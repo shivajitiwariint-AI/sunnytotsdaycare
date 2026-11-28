@@ -5,13 +5,19 @@ import { useLanguage } from "@/lib/i18n";
 
 type SunLogoProps = {
   variant?: "color" | "light";
+  compact?: boolean;
   className?: string;
 };
 
 /** Official Sunrise Day Care artwork on a transparent background. */
-export default function SunLogo({ variant = "color", className = "" }: SunLogoProps) {
+export default function SunLogo({ variant = "color", compact = false, className = "" }: SunLogoProps) {
   const { t } = useLanguage();
   const light = variant === "light";
+  const width = light
+    ? "w-[180px] sm:w-[260px]"
+    : compact
+      ? "w-[108px] sm:w-[136px]"
+      : "w-[120px] sm:w-[180px]";
 
   return (
     <span
@@ -26,7 +32,7 @@ export default function SunLogo({ variant = "color", className = "" }: SunLogoPr
         height={969}
         priority={!light}
         sizes={light ? "(max-width: 640px) 180px, 260px" : "(max-width: 640px) 120px, 180px"}
-        className={`h-auto w-[120px] object-contain sm:w-[180px] ${light ? "w-[180px] sm:w-[260px]" : ""}`}
+        className={`h-auto object-contain ${width}`}
       />
     </span>
   );

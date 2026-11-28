@@ -54,9 +54,11 @@ export default function Header() {
         <Link
           href="/"
           aria-label={t.logo.aria}
-          className="relative z-10 flex items-center py-2 transition-transform hover:scale-[1.03] md:-mt-11"
+          className={`relative z-10 flex items-center py-2 transition-transform hover:scale-[1.03] ${
+            scrolled ? "md:mt-0" : "md:-mt-11"
+          }`}
         >
-          <SunLogo />
+          <SunLogo compact={scrolled} />
         </Link>
 
         {/* desktop icon navigation — full height tabs */}
