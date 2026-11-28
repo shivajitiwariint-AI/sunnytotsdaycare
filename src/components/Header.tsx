@@ -49,9 +49,9 @@ export default function Header() {
         scrolled ? "shadow-[0_8px_30px_-12px_rgba(63,58,51,0.35)]" : ""
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-stretch justify-between sm:pl-6">
+      <div className="flex w-full items-stretch justify-between px-4 sm:px-6 lg:px-10">
         {/* logo */}
-        <Link href="/" aria-label={t.logo.aria} className="flex items-center py-2.5 pl-4 transition-transform hover:scale-[1.03] sm:pl-0">
+        <Link href="/" aria-label={t.logo.aria} className="flex items-center py-2 transition-transform hover:scale-[1.03]">
           <SunLogo />
         </Link>
 
@@ -65,11 +65,17 @@ export default function Header() {
                 key={key}
                 href={href}
                 aria-current={active ? "page" : undefined}
-                className={`flex w-[52px] flex-col items-center justify-center gap-1 px-1 outline-none transition-colors focus-visible:bg-tang-soft lg:w-[66px] xl:w-[78px] ${
-                  active ? "bg-tang text-white" : "text-fable hover:bg-tang-soft"
+                className={`group flex w-[52px] flex-col items-center justify-center gap-1 border-b-[3px] px-1 pt-1 outline-none transition-colors duration-200 focus-visible:text-tang-dark lg:w-[66px] xl:w-[78px] ${
+                  active
+                    ? "border-tang text-tang-dark"
+                    : "border-transparent text-fable hover:border-sun hover:text-tang"
                 }`}
               >
-                <Icon size={22} strokeWidth={active ? 2.2 : 1.9} />
+                <Icon
+                  size={22}
+                  strokeWidth={active ? 2.5 : 1.9}
+                  className="transition-colors duration-200"
+                />
                 <span className="text-[9px] font-semibold leading-none lg:text-[10px] xl:text-[11px]">{t.nav[key as keyof typeof t.nav]}</span>
               </Link>
             );
@@ -102,7 +108,7 @@ export default function Header() {
         </nav>
 
         {/* mobile controls */}
-        <div className="flex items-center gap-2 pr-3 md:hidden">
+        <div className="flex items-center gap-2 md:hidden">
           <Link
             href="/cart"
             aria-label={t.cart.title}
@@ -139,12 +145,14 @@ export default function Header() {
                   <Link
                     href={href}
                     aria-current={active ? "page" : undefined}
-                    className={`flex items-center justify-between rounded-xl px-3 py-3 font-bold transition-colors ${
-                      active ? "bg-tang-soft text-tang-dark" : "text-ink hover:bg-cream"
+                    className={`group flex items-center justify-between rounded-xl border-l-4 px-3 py-3 font-bold transition-colors ${
+                      active
+                        ? "border-tang bg-white text-tang-dark"
+                        : "border-transparent text-ink hover:text-tang"
                     }`}
                   >
                     <span className="flex items-center gap-3">
-                      <Icon size={20} className={active ? "text-tang" : "text-ink-soft"} />
+                      <Icon size={20} className={`transition-colors ${active ? "text-tang" : "text-ink-soft group-hover:text-tang"}`} strokeWidth={active ? 2.4 : 1.8} />
                       {t.nav[key as keyof typeof t.nav]}
                     </span>
                     <ChevronRight size={18} className="text-ink/30" />

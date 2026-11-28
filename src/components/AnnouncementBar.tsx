@@ -34,7 +34,7 @@ export default function AnnouncementBar() {
 
   return (
     <div className="relative bg-tang-dark text-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-center gap-2.5 px-10 py-2 text-center text-[11px] font-bold tracking-wide sm:text-xs">
+      <div className="flex w-full items-center justify-center gap-2.5 px-10 py-2 text-center text-[11px] font-bold tracking-wide sm:text-xs">
         <Megaphone size={14} className="hidden shrink-0 text-sun sm:block" />
         <Link href={site.announcement.href || "/contact"} className="group inline-flex items-center gap-1.5 hover:text-sun">
           <span>{text}</span>

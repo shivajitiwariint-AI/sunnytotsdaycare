@@ -80,7 +80,7 @@ export default function Hero() {
               src={s.image}
               alt={s.alt}
               fill
-              loading={i === 0 ? "eager" : undefined}
+              loading="eager"
               sizes="100vw"
               className={`object-cover object-center ${i === index ? "hero-ken-burns" : "scale-105"}`}
             />

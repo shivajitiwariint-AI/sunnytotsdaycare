@@ -20,8 +20,8 @@ export default function Footer() {
   return (
     <footer className="bg-night text-cream/85">
       {/* top strip */}
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="grid gap-10 py-12 md:grid-cols-12">
+      <div className="w-full px-4 sm:px-6 lg:px-10">
+        <div className="grid gap-10 py-12 md:grid-cols-12 lg:gap-14">
           {/* brand + about */}
           <div className="md:col-span-3">
             <Link href="/" aria-label={t.logo.aria} className="inline-block">
