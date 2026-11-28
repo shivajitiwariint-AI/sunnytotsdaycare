@@ -72,8 +72,8 @@ export default function Header() {
                 }`}
               >
                 <Icon
-                  size={22}
-                  strokeWidth={active ? 2.5 : 1.9}
+                  size={28}
+                  strokeWidth={active ? 2.3 : 1.9}
                   className="transition-colors duration-200"
                 />
                 <span className="text-[9px] font-semibold leading-none lg:text-[10px] xl:text-[11px]">{t.nav[key as keyof typeof t.nav]}</span>
@@ -88,7 +88,7 @@ export default function Header() {
             aria-label={t.header.switchLanguage}
             className="group my-auto ml-2 flex h-10 items-center gap-1.5 rounded-full border border-fable/20 bg-paper px-2.5 text-[11px] font-black text-fable transition-all hover:border-tang hover:text-tang-dark xl:ml-3 xl:h-11 xl:px-3 xl:text-xs"
           >
-            <Globe size={17} strokeWidth={2.1} className="transition-transform duration-300 group-hover:rotate-12" />
+            <Globe size={19} strokeWidth={2.1} className="transition-transform duration-300 group-hover:rotate-12" />
             {lang === "en" ? "हिं" : "EN"}
           </button>
 
@@ -98,7 +98,7 @@ export default function Header() {
             aria-label={t.cart.title}
             className="relative my-auto ml-2 mr-2 flex h-10 w-10 items-center justify-center rounded-full bg-fable text-white transition-all hover:bg-tang xl:h-11 xl:w-11"
           >
-            <ShoppingCart size={21} strokeWidth={2.1} />
+            <ShoppingCart size={24} strokeWidth={2.1} />
             {count > 0 && (
               <span className="absolute -right-1.5 -top-1.5 flex h-6 min-w-6 items-center justify-center rounded-full border-2 border-white bg-tang px-1 text-[10px] font-black text-white">
                 {count > 99 ? "99+" : count}
@@ -152,7 +152,7 @@ export default function Header() {
                     }`}
                   >
                     <span className="flex items-center gap-3">
-                      <Icon size={20} className={`transition-colors ${active ? "text-tang" : "text-ink-soft group-hover:text-tang"}`} strokeWidth={active ? 2.4 : 1.8} />
+                      <Icon size={24} className={`transition-colors ${active ? "text-tang" : "text-ink-soft group-hover:text-tang"}`} strokeWidth={active ? 2.4 : 1.8} />
                       {t.nav[key as keyof typeof t.nav]}
                     </span>
                     <ChevronRight size={18} className="text-ink/30" />
@@ -174,7 +174,7 @@ export default function Header() {
               aria-label={t.header.switchLanguage}
               className="flex items-center gap-1.5 rounded-2xl border border-fable/20 bg-paper px-4 py-3 text-sm font-black text-fable"
             >
-              <Globe size={17} /> {lang === "en" ? "हिं" : "EN"}
+              <Globe size={19} /> {lang === "en" ? "हिं" : "EN"}
             </button>
           </div>
         </div>
