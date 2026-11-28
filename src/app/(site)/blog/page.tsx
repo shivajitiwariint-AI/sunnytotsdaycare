@@ -5,7 +5,7 @@ import { getPublicPosts } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog — Stories From Our Classrooms",
   description:
-    "Parenting tips, in-class stories, healthy lunchbox ideas and kindergarten wisdom from the teachers at Fable Children Kindergarten, Koramangala, Bengaluru.",
+    "Parenting tips, in-class stories, healthy lunchbox ideas and kindergarten wisdom from the teachers at Sunrise Daycare, Koramangala, Bengaluru.",
 };
 
 export default async function BlogPage() {

@@ -8,7 +8,7 @@ export function logDbFallback(feature: string): void {
   if (logged.has(feature)) return;
   logged.add(feature);
   console.warn(
-    `[fable] ${feature}: MySQL unavailable — using bundled fallback. ` +
+    `[sunrise] ${feature}: MySQL unavailable — using bundled fallback. ` +
       `Start XAMPP MySQL (D:\\PHP\\mysql_start.bat) to enable live data.`,
   );
 }

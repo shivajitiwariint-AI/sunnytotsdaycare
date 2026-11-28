@@ -57,7 +57,7 @@ export default function SettingsForm({ initial }: { initial: SiteSettings }) {
           </label>
           <label className="mt-4 block">
             <span className={label}>Email</span>
-            <input type="email" className={field} value={settings.email} onChange={(e) => setTop("email", e.target.value)} placeholder="hello@fablekindergarten.in" />
+            <input type="email" className={field} value={settings.email} onChange={(e) => setTop("email", e.target.value)} placeholder="hello@sunrisedaycare.in" />
           </label>
           <label className="mt-4 block">
             <span className={label}>Address</span>

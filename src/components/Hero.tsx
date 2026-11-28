@@ -10,7 +10,7 @@ import { useLanguage } from "@/lib/i18n";
 
 const SLIDE_MS = 7000;
 
-/** Hand-drawn flourishes that frame the headline, Fable-style. */
+/** Hand-drawn flourishes that frame the headline, Sunrise-style. */
 const DOODLES = [
   "M12 42c-9-7-10-20 1-24 7-2 11 3 12 8 1-5 5-10 12-8 11 4 10 17 1 24l-13 8-13-8z",
   "M8 8h40M12 22h32M16 36h24M20 50h16",

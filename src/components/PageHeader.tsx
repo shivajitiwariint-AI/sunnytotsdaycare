@@ -10,7 +10,7 @@ type PageHeaderProps = {
   crumb: string;
 };
 
-/** Inner-page hero band with breadcrumb, matching the Fable look. */
+/** Inner-page hero band with breadcrumb, matching the Sunrise look. */
 export default function PageHeader({ kicker, title, crumb }: PageHeaderProps) {
   const { t } = useLanguage();
   return (

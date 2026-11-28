@@ -7,7 +7,7 @@ import { useLanguage } from "@/lib/i18n";
 
 type Weekday = "Monday" | "Tuesday" | "Wednesday" | "Thursday" | "Friday";
 
-/** Tabbed weekly timetable + matching meal menu, Fable style. */
+/** Tabbed weekly timetable + matching meal menu, Sunrise style. */
 export default function DailySchedule() {
   const { t } = useLanguage();
   const [day, setDay] = useState<Weekday>("Monday");

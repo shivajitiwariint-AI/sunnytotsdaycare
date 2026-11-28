@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import OrderContent from "@/components/OrderContent";
 
 export const metadata: Metadata = {
-  title: "Order Confirmed — Fable Kindergarten Shop",
+  title: "Order Confirmed — Sunrise Daycare Shop",
   description:
-    "Thank you for your Fable Kindergarten shop order. We'll call to confirm delivery, and you can pay cash or UPI when it arrives.",
+    "Thank you for your Sunrise Daycare shop order. We'll call to confirm delivery, and you can pay cash or UPI when it arrives.",
 };
 
 // Order numbers are customer-specific, so this route renders at request time.

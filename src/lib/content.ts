@@ -43,7 +43,7 @@ export async function getSiteContent(): Promise<ContentOverrides> {
       try {
         result[row.locale][row.section_key] = JSON.parse(row.content);
       } catch {
-        console.warn(`[fable] content: invalid JSON for ${row.section_key}/${row.locale}`);
+        console.warn(`[sunrise] content: invalid JSON for ${row.section_key}/${row.locale}`);
       }
     }
   } catch {

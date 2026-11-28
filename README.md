@@ -1,6 +1,6 @@
-# Fable — Children Kindergarten & Daycare (Next.js)
+# Sunrise Daycare — Children Kindergarten & Daycare (Next.js)
 
-A bright, playful **kindergarten / child-care website** built with **Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4** — an original re-implementation inspired by the *"Fable — Children Kindergarten WordPress Theme"* demo (QuanticaLabs). Fully **bilingual (English + हिंदी)**, with an **online shop**, a **MySQL-backed CMS admin panel**, a **fees/price list**, and a **MySQL-backed** admissions pipeline. All code is original; no proprietary Fable/QuanticaLabs assets are included.
+A bright, playful **kindergarten / child-care website** built with **Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4** — an original re-implementation inspired by the *"Sunrise — Children Kindergarten WordPress Theme"* demo (QuanticaLabs). Fully **bilingual (English + हिंदी)**, with an **online shop**, a **MySQL-backed CMS admin panel**, a **fees/price list**, and a **MySQL-backed** admissions pipeline. All code is original; no proprietary Sunrise/QuanticaLabs assets are included.
 
 **Brand slogan:** *Big dreams start with small hands.* (बड़े सपने छोटे हाथों से शुरू होते हैं।)
 
@@ -20,7 +20,7 @@ npm run lint     # eslint
 
 | Route | Description |
 | --- | --- |
-| `/` | Home — 4-slide hero (full-width, Ken Burns, rectangular progress tabs), welcome + founder, stats band, **brand manifesto "Big dreams start with small hands."**, classes grid, price-list teaser, marquee, "A Day at Fable" timetable + chef's menu, gallery, testimonials, latest blog posts, enrolment CTA, newsletter |
+| `/` | Home — 4-slide hero (full-width, Ken Burns, rectangular progress tabs), welcome + founder, stats band, **brand manifesto "Big dreams start with small hands."**, classes grid, price-list teaser, marquee, "A Day at Sunrise" timetable + chef's menu, gallery, testimonials, latest blog posts, enrolment CTA, newsletter |
 | `/about` | Story, values, team |
 | `/classes` | Class details + parent FAQ accordion |
 | `/fees` | Full 2026–27 fee structure — admission ₹25,000 (one-time), tuition per class (Little Lambs ₹18,000 → Little Explorers ₹12,000 / mo), transport ₹2,500/mo, uniform kit ₹3,500, meals included, 10% sibling discount |
@@ -47,7 +47,7 @@ A self-contained back office for managing **every page, product, order and enqui
 | `/admin/subscribers` | Newsletter list + CSV export |
 | `/admin/settings` | Brand, hours, announcement ribbon (with dismiss), socials, SEO |
 
-**Default demo credentials** (change via `.env.local`): `admin@fable.local` / `fable-admin`.
+**Default demo credentials** (change via `.env.local`): `admin@sunrisedaycare.local` / `fable-admin`.
 
 ## 🌐 Bilingual (English / हिंदी)
 
@@ -82,7 +82,7 @@ The shop catalog, orders, contact enquiries, newsletter subscribers, CMS copy, s
    DB_NAME=fable_kindergarten
 
    # Admin panel
-   ADMIN_EMAIL=admin@fable.local
+   ADMIN_EMAIL=admin@sunrisedaycare.local
    ADMIN_PASSWORD=fable-admin
    ADMIN_SESSION_SECRET=replace-with-a-long-random-string
    # COOKIE_SECURE=true    # only behind HTTPS
@@ -127,9 +127,9 @@ A `src/proxy.ts` gate (Next 16 "Proxy", Node runtime) redirects all unauthentica
 
 ## Theme highlights
 
-- Full-bleed hero slider with Ken Burns photography, crayon squiggle doodles, dashed storybook frame, rectangular progress tabs + counter + swipe (Fable-style)
-- The **Fable Promise** manifesto — "Big dreams start with small hands." — as a 4th hero slide and a full-width homepage section
-- 4th slide showcases the brand slogan over Fable's garden photography
+- Full-bleed hero slider with Ken Burns photography, crayon squiggle doodles, dashed storybook frame, rectangular progress tabs + counter + swipe (Sunrise-style)
+- The **Sunrise Promise** manifesto — "Big dreams start with small hands." — as a 4th hero slide and a full-width homepage section
+- 4th slide showcases the brand slogan over Sunrise's garden photography
 - Hand-lettered "Handlee"/"Kalam" kickers + chunky Lato/Baloo headlines on a polka-dot cream canvas
 - `@theme` design tokens in `src/app/globals.css`: tang, sun, leaf, grape, sky, berry, fable
 - Fully responsive, keyboard-accessible tabs/lightbox/accordion, reduced-motion-friendly animation
@@ -159,7 +159,7 @@ scripts/seed-db.mjs      # one-shot local DB setup
 
 ## Credits
 
-- Design direction inspired by the *Fable — Children Kindergarten WordPress Theme* demo (QuanticaLabs). This is an **independent re-creation for educational/demo purposes**, not an official QuanticaLabs product and not for resale.
+- Design direction inspired by the *Sunrise — Children Kindergarten WordPress Theme* demo (QuanticaLabs). This is an **independent re-creation for educational/demo purposes**, not an official QuanticaLabs product and not for resale.
 - Photos: [Unsplash](https://unsplash.com/) (free license), bundled locally in `public/images/`.
 - Fonts: Lato, Baloo 2, Handlee, Kalam via `next/font/google` (self-hosted).
 - Icons: [lucide-react](https://lucide.dev/).

@@ -38,7 +38,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: {
       default: settings.seo.title,
-      template: `%s | ${settings.name} Kindergarten`,
+      template: `%s | ${settings.name}`,
     },
     description: settings.seo.description,
     keywords: [

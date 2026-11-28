@@ -36,7 +36,7 @@ export async function POST(request: Request) {
       [cleanName, cleanEmail, cleanPhone, cleanSubject, cleanClass, cleanMessage],
     );
   } catch (error) {
-    console.error("[fable] contact: insert failed →", error);
+    console.error("[sunrise] contact: insert failed →", error);
     return Response.json({ error: "Message could not be saved right now — please call us." }, { status: 503 });
   }
 

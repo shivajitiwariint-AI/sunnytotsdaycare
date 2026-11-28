@@ -10,7 +10,7 @@ export type { AdminSession } from "@/lib/admin-session";
 
 export function adminCredentials() {
   return {
-    email: (process.env.ADMIN_EMAIL ?? "admin@fable.local").trim().toLowerCase(),
+    email: (process.env.ADMIN_EMAIL ?? "admin@sunrisedaycare.local").trim().toLowerCase(),
     password: process.env.ADMIN_PASSWORD ?? "fable-admin",
   };
 }
@@ -25,7 +25,7 @@ export function validAdminCredentials(email: string, password: string): boolean 
 }
 
 export async function setAdminSession(email: string): Promise<void> {
-  const session: AdminSession = { email, name: "Fable Admin", exp: Date.now() + SESSION_MS };
+  const session: AdminSession = { email, name: "Sunrise Daycare Admin", exp: Date.now() + SESSION_MS };
   const jar = await cookies();
   jar.set(ADMIN_COOKIE, createAdminToken(session), {
     httpOnly: true,

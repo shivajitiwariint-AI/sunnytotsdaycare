@@ -11,7 +11,7 @@ export default function DownloadSubscribersButton({ subscribers }: { subscribers
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement("a");
     anchor.href = url;
-    anchor.download = "fable-subscribers.csv";
+    anchor.download = "sunrise-subscribers.csv";
     anchor.click();
     URL.revokeObjectURL(url);
   };

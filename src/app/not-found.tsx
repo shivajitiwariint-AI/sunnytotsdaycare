@@ -8,7 +8,7 @@ export default function RootNotFound() {
       <h1 className="font-lato text-5xl font-black text-ink">404</h1>
       <p className="max-w-sm text-ink-soft">The page you are looking for doesn&apos;t exist or has moved.</p>
       <Link href="/" className="rounded-full bg-tang px-6 py-3 font-lato text-sm font-black uppercase tracking-widest text-white">
-        Back to Fable
+        Back to Sunrise Daycare
       </Link>
     </main>
   );

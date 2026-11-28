@@ -22,7 +22,7 @@ export default async function AdminMessagesPage({
   try {
     messages = await getAdminMessages(status);
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] messages list failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] messages list failed →", error);
     dbError = true;
   }
 

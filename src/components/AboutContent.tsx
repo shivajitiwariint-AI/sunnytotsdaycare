@@ -31,7 +31,7 @@ export default function AboutContent() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] border-8 border-cream shadow-2xl">
               <Image
                 src="/images/classroom.jpg"
-                alt="Morning story circle in a Fable classroom"
+                alt="Morning story circle in a Sunrise classroom"
                 fill
                 sizes="(max-width: 1024px) 90vw, 520px"
                 className="object-cover"

@@ -46,7 +46,7 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
             <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[2.5rem] border-8 border-cream shadow-2xl">
               <Image
                 src="/images/teacher.jpg"
-                alt="Maria Alvarez, Fable's founder and principal"
+                alt="Maria Alvarez, Sunrise's founder and principal"
                 fill
                 sizes="(max-width: 1024px) 90vw, 400px"
                 className="object-cover object-top"
@@ -107,7 +107,7 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
           <div className="relative min-h-72 overflow-hidden sm:min-h-96">
             <Image
               src="/images/park.jpg"
-              alt={lang === "hi" ? "फेबल के धूप भरे बगीचे में हँसते-खेलते बच्चे" : "Children laughing and playing together in Fable's sunlit garden"}
+              alt={lang === "hi" ? "सनराइज़ के धूप भरे बगीचे में हँसते-खेलते बच्चे" : "Children laughing and playing together in Sunrise's sunlit garden"}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="scale-105 object-cover object-center"

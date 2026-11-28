@@ -24,7 +24,7 @@ export default async function AdminLoginPage() {
       <div className="relative hidden overflow-hidden bg-night lg:flex lg:flex-col lg:justify-between lg:p-12">
         <Image
           src="/images/park.jpg"
-          alt="Children playing in Fable's sunlit garden"
+          alt="Children playing in Sunrise's sunlit garden"
           fill
           priority
           sizes="50vw"
@@ -37,7 +37,7 @@ export default async function AdminLoginPage() {
             <Sun size={28} strokeWidth={2.4} />
           </span>
           <span className="leading-tight">
-            <span className="block font-lato text-2xl font-black text-white">Fable</span>
+            <span className="block font-lato text-2xl font-black text-white">Sunrise</span>
             <span className="block font-handlee text-lg text-sun">Admin Studio</span>
           </span>
         </div>
@@ -48,7 +48,7 @@ export default async function AdminLoginPage() {
             With small hands.
           </h1>
           <p className="mt-5 max-w-md leading-relaxed text-cream/85">
-            Manage the whole Fable website from one calm command centre — orders, products, bilingual pages,
+            Manage the whole Sunrise website from one calm command centre — orders, products, bilingual pages,
             blog, fees, enquiries and more.
           </p>
           <div className="mt-8 flex gap-8 border-t border-white/15 pt-6 text-cream/80">
@@ -74,7 +74,7 @@ export default async function AdminLoginPage() {
               <Sun size={24} strokeWidth={2.4} />
             </span>
             <span className="leading-tight">
-              <span className="block font-lato text-xl font-black text-ink">Fable</span>
+              <span className="block font-lato text-xl font-black text-ink">Sunrise</span>
               <span className="block font-handlee text-base text-tang">Admin Studio</span>
             </span>
           </div>
@@ -87,7 +87,7 @@ export default async function AdminLoginPage() {
           </div>
 
           <Link href="/" className="mt-6 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-ink-soft transition-colors hover:text-tang-dark">
-            <ArrowLeft size={14} /> Back to fablekindergarten.in
+            <ArrowLeft size={14} /> Back to Sunrise Daycare
           </Link>
         </div>
       </div>

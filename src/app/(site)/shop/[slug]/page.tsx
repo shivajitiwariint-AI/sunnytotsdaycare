@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: PageProps<"/shop/[slug]">): P
   const product = PRODUCTS.find((p) => p.slug === slug);
   if (!product) return { title: "Product Not Found" };
   return {
-    title: `${product.nameEn} — Fable Shop`,
+    title: `${product.nameEn} — Sunrise Shop`,
     description: `${product.descriptionEn} ₹${product.priceInr}, cash/UPI on delivery with free delivery above ₹999 in Bengaluru.`,
   };
 }

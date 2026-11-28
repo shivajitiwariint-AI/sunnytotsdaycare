@@ -29,7 +29,7 @@ export default async function AdminProductsPage({
   try {
     products = await listAdminProducts();
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] products list failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] products list failed →", error);
     dbError = true;
   }
 
@@ -42,7 +42,7 @@ export default async function AdminProductsPage({
     <div>
       <AdminPageHeader
         title="Products"
-        subtitle="The Fable shop catalogue — prices, stock, badges and bilingual copy."
+        subtitle="The Sunrise shop catalogue — prices, stock, badges and bilingual copy."
         action={
           <Link href="/admin/products/new" className="inline-flex items-center gap-2 rounded-2xl bg-tang px-4 py-2.5 font-lato text-[11px] font-black uppercase tracking-widest text-white shadow-lg shadow-tang/25 transition-all hover:bg-tang-dark">
             <Plus size={16} strokeWidth={2.6} /> New product

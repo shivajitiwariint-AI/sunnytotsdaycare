@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-//  Fable — editable site settings
+//  Sunrise — editable site settings
 //  Defaults mirror the original hard-coded site data; the admin
 //  panel can override any of these values in MySQL (site_settings).
 // ─────────────────────────────────────────────────────────────
@@ -38,8 +38,8 @@ export type SiteSettings = {
 };
 
 export const DEFAULT_SETTINGS: SiteSettings = {
-  name: SITE.name,
-  tagline: { en: "Children Kindergarten", hi: "चिल्ड्रन किंडरगार्टन" },
+  name: "Sunrise Daycare",
+  tagline: { en: "Where Little Stars Rise", hi: "जहाँ छोटे सितारे उगते हैं" },
   phone: SITE.phone,
   email: SITE.email,
   address: SITE.address,
@@ -68,9 +68,9 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     tuition: Object.fromEntries(CLASSES.map((c) => [c.id, c.tuitionInr])),
   },
   seo: {
-    title: "Fable — Children Kindergarten & Daycare",
+    title: "Sunrise Daycare — Play-Based Kindergarten & Daycare in Bengaluru",
     description:
-      "Fable is a joyful, play-based kindergarten and daycare for children aged 12 months to 5 years in Koramangala, Bengaluru. Small classes, certified teachers, fresh homemade meals and a home away from home — since 1998.",
+      "Sunrise Daycare is a joyful, play-based kindergarten and daycare for children aged 12 months to 5 years in Koramangala, Bengaluru. Small classes, certified teachers, fresh homemade meals, outdoor adventures and a home away from home.",
   },
 };
 

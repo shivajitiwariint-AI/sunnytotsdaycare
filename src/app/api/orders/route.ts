@@ -51,7 +51,7 @@ export async function POST(request: Request) {
   try {
     prices = await getProductPrices(slugs);
   } catch (error) {
-    console.error("[fable] orders: database unavailable →", error);
+    console.error("[sunrise] orders: database unavailable →", error);
     return Response.json({ error: "Shop is temporarily unavailable — please try again in a moment." }, { status: 503 });
   }
   if (slugs.some((s) => !prices.has(s))) return bad("One or more products no longer exist");
@@ -104,7 +104,7 @@ export async function POST(request: Request) {
     await conn.commit();
   } catch (error) {
     await conn.rollback();
-    console.error("[fable] orders: transaction failed →", error);
+    console.error("[sunrise] orders: transaction failed →", error);
     return Response.json({ error: "Could not place the order — please try again." }, { status: 503 });
   } finally {
     conn.release();

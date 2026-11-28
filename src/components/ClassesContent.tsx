@@ -44,7 +44,7 @@ export default function ClassesContent() {
                 <div className={`relative min-h-64 lg:min-h-96 ${flip ? "lg:order-2" : ""}`}>
                   <Image
                     src={cls.image}
-                    alt={`${localized.name} class at Fable Kindergarten`}
+                    alt={`${localized.name} class at Sunrise Daycare`}
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover object-center"

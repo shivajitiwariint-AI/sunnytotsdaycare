@@ -22,7 +22,7 @@ export async function POST(request: Request) {
   try {
     await pool.query("INSERT IGNORE INTO newsletter_subscribers (email) VALUES (?)", [email]);
   } catch (error) {
-    console.error("[fable] newsletter: insert failed →", error);
+    console.error("[sunrise] newsletter: insert failed →", error);
     return Response.json({ error: "Could not subscribe right now — please try again." }, { status: 503 });
   }
 

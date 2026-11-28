@@ -77,7 +77,7 @@ export async function updateOrderAction(formData: FormData): Promise<void> {
   try {
     await setOrderStatus(id, status, note);
   } catch (error) {
-    console.error("[fable] order update failed →", error);
+    console.error("[sunrise] order update failed →", error);
   }
   revalidatePath(`/admin/orders/${id}`);
   revalidatePath("/admin/orders");
@@ -134,7 +134,7 @@ export async function setMessageStatusAction(formData: FormData): Promise<void> 
     try {
       await setMessageStatus(id, status);
     } catch (error) {
-      console.error("[fable] message status failed →", error);
+      console.error("[sunrise] message status failed →", error);
     }
   }
   revalidatePath("/admin/messages");
@@ -284,7 +284,7 @@ export async function importStarterPostsAction(): Promise<void> {
   try {
     imported = await importStarterPosts();
   } catch (error) {
-    console.error("[fable] starter posts import failed →", error);
+    console.error("[sunrise] starter posts import failed →", error);
   }
   updateTag("blog-posts");
   redirect(`/admin/blog?imported=${imported}`);

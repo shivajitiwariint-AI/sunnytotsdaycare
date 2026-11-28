@@ -43,7 +43,7 @@ export default function FeesTable({ compact = false }: FeesTableProps) {
                       <span className="block font-lato text-sm font-black text-ink">{copy.name}</span>
                       {!compact && (
                         <span className="block text-[10px] font-bold uppercase tracking-widest text-ink-soft">
-                          Fable · Koramangala
+                          Sunrise · Koramangala
                         </span>
                       )}
                     </span>

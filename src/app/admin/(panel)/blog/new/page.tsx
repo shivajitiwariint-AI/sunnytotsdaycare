@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "New Article" };
 export default function NewBlogPostPage() {
   return (
     <div>
-      <AdminPageHeader title="New article" subtitle="A new story for the Fable blog — in English and Hindi." />
+      <AdminPageHeader title="New article" subtitle="A new story for the Sunrise blog — in English and Hindi." />
       <BlogPostForm />
     </div>
   );

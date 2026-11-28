@@ -20,7 +20,7 @@ export default async function AdminPanelLayout({ children }: { children: ReactNo
   try {
     badges = await getAdminBadges();
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] badges failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] badges failed →", error);
   }
 
   return (

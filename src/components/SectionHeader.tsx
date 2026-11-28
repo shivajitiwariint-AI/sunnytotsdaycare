@@ -5,7 +5,7 @@ type SectionHeaderProps = {
   align?: "center" | "left";
 };
 
-/** Hand-lettered kicker + chunky Lato headline + crayon squiggle, Fable style. */
+/** Hand-lettered kicker + chunky Lato headline + crayon squiggle, Sunrise style. */
 export default function SectionHeader({ kicker, title, sub, align = "center" }: SectionHeaderProps) {
   const alignCls = align === "center" ? "items-center text-center" : "items-start text-left";
 

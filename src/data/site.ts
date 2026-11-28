@@ -4,10 +4,10 @@
 // ─────────────────────────────────────────────────────────────
 
 export const SITE = {
-  name: "Fable",
+  name: "Sunrise Daycare",
   phone: "+91 98450 12345",
   phoneHref: "tel:+919845012345",
-  email: "hello@fablekindergarten.in",
+  email: "hello@sunrisedaycare.in",
   address: "42 Lotus Avenue, 5th Block, Koramangala, Bengaluru, KA 560095",
   established: 1998,
 };
@@ -45,7 +45,7 @@ export const CLASSES: ClassGroup[] = [
   { id: "little-explorers",ratio: "1 : 8", capacity: 18, enrolled: 14, tuitionInr: 12000, image: "/images/class-explorers.jpg",bar: "bg-sky",   soft: "bg-sky-soft",   text: "text-sky-dark",   dot: "bg-sky" },
 ];
 
-// ── A day at Fable — colored tag dots ─────────────────────────
+// ── A day at Sunrise — colored tag dots ─────────────────────────
 export type ScheduleTag = "care" | "learn" | "meal" | "outdoor" | "rest" | "art";
 
 export const TAG_STYLES: Record<ScheduleTag, { dot: string }> = {

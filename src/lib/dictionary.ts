@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-//  Fable — bilingual dictionary (English + हिंदी)
+//  Sunrise — bilingual dictionary (English + हिंदी)
 //  Keep en / hi structurally identical — TypeScript enforces it.
 // ─────────────────────────────────────────────────────────────
 
@@ -19,8 +19,8 @@ const en = {
     hours: "Mon – Fri · 7:00 AM – 6:00 PM",
   },
   logo: {
-    aria: "Fable — Children Kindergarten, home",
-    tagline: "Children Kindergarten",
+    aria: "Sunrise Daycare — where little stars rise, home",
+    tagline: "Where Little Stars Rise",
   },
   header: {
     openMenu: "Open menu",
@@ -33,10 +33,10 @@ const en = {
 
   hero: {
     slides: [
-      { kicker: "Welcome to Fable!", lineOne: "Perfect Education", accent: "For Your Child", sub: "A play-based kindergarten and daycare in Koramangala — small classes, big imaginations and a home away from home.", cta: "Book a Free Tour", href: "/contact", image: "/images/hero-play.jpg", alt: "Toddler exploring learning toys on a soft rug at Fable Kindergarten" },
+      { kicker: "Welcome to Sunrise Daycare!", lineOne: "Perfect Education", accent: "For Your Child", sub: "A play-based kindergarten and daycare in Koramangala — small classes, big imaginations and a home away from home.", cta: "Book a Free Tour", href: "/contact", image: "/images/hero-play.jpg", alt: "Toddler exploring learning toys on a soft rug at Sunrise Daycare" },
       { kicker: "Creative Arts & Play!", lineOne: "Where Little Minds", accent: "Are Born", sub: "Paint, clay, music and muddy-knee adventures every day — because little minds learn best with their hands.", cta: "Peek Inside Classes", href: "/classes", image: "/images/hero-paint.jpg", alt: "Smiling girl covered in colourful paint after the art studio" },
       { kicker: "Safe & Loving Care!", lineOne: "A Safe Home", accent: "Away From Home", sub: "CCTV-secured campus, certified teachers and fresh meals cooked on-site — so you can breathe easy while they blossom.", cta: "Meet Your Teachers", href: "/about", image: "/images/hero-sun.jpg", alt: "Joyful little girl on her way to kindergarten" },
-      { kicker: "The Fable Promise!", lineOne: "Big Dreams Start", accent: "With Small Hands", sub: "Play-based learning in beautifully small classes — where curiosity is planted and confidence blooms.", cta: "Book a Free Tour", href: "/contact", image: "/images/park.jpg", alt: "Children laughing and playing together in Fable's sunlit garden" },
+      { kicker: "The Sunrise Daycare Promise!", lineOne: "Big Dreams Start", accent: "With Small Hands", sub: "Play-based learning in beautifully small classes — where curiosity is planted and confidence blooms.", cta: "Book a Free Tour", href: "/contact", image: "/images/park.jpg", alt: "Children laughing and playing together in Sunrise's sunlit garden" },
     ],
     prevSlide: "Previous slide",
     nextSlide: "Next slide",
@@ -49,7 +49,7 @@ const en = {
   },
 
   slogan: {
-    kicker: "The Fable Promise",
+    kicker: "The Sunrise Daycare Promise",
     lineOne: "Big dreams start",
     lineTwo: "with small hands.",
     body: "Twenty-five years of patient, playful learning — because childhood is not a race, it is a garden.",
@@ -58,7 +58,7 @@ const en = {
   },
 
   welcome: {
-    kicker: "Welcome To Fable",
+    kicker: "Welcome To Sunrise Daycare",
     title: "Where Every Child Learns to Shine",
     body: "We provided four classes with nine to twenty children each, aged twelve months to five years — sized so every child is seen, heard and celebrated. Our days blend Montessori materials, outdoor adventures, storytelling and yes — plenty of paint.",
     checklist: [
@@ -75,7 +75,7 @@ const en = {
   },
 
   homeClasses: {
-    kicker: "Discover Fable",
+    kicker: "Discover Sunrise",
     title: "Our Classes & Age Groups",
     sub: "Four lovingly-sized classrooms, each designed around a stage of growing. Tap a card to see ratios, tuition and what's included.",
     viewAll: "View Full Class Details",
@@ -163,7 +163,7 @@ const en = {
       { q: "Is the admission fee refundable?", a: "No — the ₹25,000 admission fee is one-time and non-refundable. It covers registration and your child's welcome kit." },
       { q: "Can I pay monthly instead of quarterly?", a: "Yes. Tuition may be paid monthly or quarterly; quarterly is simply our default billing cycle." },
       { q: "Do you charge extra for meals or activities?", a: "No. Breakfast, lunch, two snacks, learning materials and activity costs are all included in tuition." },
-      { q: "How does the sibling discount work?", a: "A 10% discount applies to the monthly tuition of the second child enrolled at Fable." },
+      { q: "How does the sibling discount work?", a: "A 10% discount applies to the monthly tuition of the second child enrolled at Sunrise." },
       { q: "Is transport included?", a: "The door-to-door bus is optional at ₹2,500 per month. Many Koramangala families use it both ways." },
     ],
     ctaTitle: "Visit before you decide",
@@ -173,7 +173,7 @@ const en = {
 
   features: {
     kicker: "Why Parents Love Us",
-    title: "The Fable Promise, Every Single Day",
+    title: "The Sunrise Daycare Promise, Every Single Day",
     items: [
       { label: "Safe & Secure", desc: "CCTV, secure entry & emergency drills" },
       { label: "Certified Educators", desc: "Early-years degrees & CPR/first aid" },
@@ -186,10 +186,10 @@ const en = {
 
   day: {
     kicker: "Weekly Rhythm",
-    title: "A Day At Fable",
+    title: "A Day At Sunrise",
     sub: "Predictable, cozy routines with room for wonder. Pick a day to peek at the timetable — and today's chef-made menu.",
     fullDay: "Full-day program",
-    dayAt: "{day} at Fable",
+    dayAt: "{day} at Sunrise",
     chefsMenu: "Chef’s Menu",
     cookedFresh: "Cooked fresh on-site every morning · nut-free kitchen",
     mealsNote: "Whole grains, fresh produce, zero refined sugar before 3 PM. Weekly menus are emailed to families every Friday.",
@@ -220,7 +220,7 @@ const en = {
   },
 
   gallery: {
-    kicker: "Life At Fable",
+    kicker: "Life At Sunrise",
     title: "Little Moments, Big Memories",
     captions: [
       "Outdoor adventure day at the park",
@@ -238,13 +238,13 @@ const en = {
   },
 
   testimonials: {
-    kicker: "Parents Love Fable",
+    kicker: "Parents Love Sunrise",
     title: "Don't Take Our Word For It",
     items: [
-      { quote: "Fable transformed our shy daughter into a confident, singing, book-loving little person. The teachers notice everything — and they share it all with us.", name: "Sarah Mitchell", role: "Parent of Emma · Rainbow Artists" },
+      { quote: "Sunrise transformed our shy daughter into a confident, singing, book-loving little person. The teachers notice everything — and they share it all with us.", name: "Sarah Mitchell", role: "Parent of Emma · Rainbow Artists" },
       { quote: "The daily photos, the loving lunch menu, the calm nap routine — everything feels thoughtful. Our son runs to the door every morning. That says everything.", name: "David Okafor", role: "Parent of Noah · Little Explorers" },
-      { quote: "We toured six preschools. Fable was the only one where the kids actually looked happy and the teachers knew every child's name. We never looked back.", name: "Priya Raman", role: "Parent of Ayaan · Shining Stars" },
-      { quote: "From Little Lambs to graduation, Fable grew with us. The school-readiness portfolio made kindergarten placement completely stress-free.", name: "Jennifer & Mark Alvarez", role: "Parents of Lucas · Little Explorers" },
+      { quote: "We toured six preschools. Sunrise was the only one where the kids actually looked happy and the teachers knew every child's name. We never looked back.", name: "Priya Raman", role: "Parent of Ayaan · Shining Stars" },
+      { quote: "From Little Lambs to graduation, Sunrise grew with us. The school-readiness portfolio made kindergarten placement completely stress-free.", name: "Jennifer & Mark Alvarez", role: "Parents of Lucas · Little Explorers" },
     ],
     prev: "Previous testimonial",
     next: "Next testimonial",
@@ -257,7 +257,7 @@ const en = {
     categoryLabel: { News: "News", "Parenting Tips": "Parenting Tips", Recipes: "Recipes" } as Record<string, string>,
   },
   blog: {
-    kicker: "The Fable Blog",
+    kicker: "The Sunrise Blog",
     title: "Stories From Our Classrooms",
     crumb: "Blog",
     filterAll: "All",
@@ -284,7 +284,7 @@ const en = {
         "Every September, parents ask us the same question: “Is my child really ready?” The honest answer is that readiness is not a single milestone — it is a constellation of small, everyday skills that bloom at different times for every child.",
         "Our Little Explorers teachers look for curiosity first. A child who asks “why?” a dozen times a day, follows a simple two-step instruction, and can sit with a picture book for ten minutes is building the exact muscles kindergarten will flex.",
         "Social readiness matters just as much. Sharing a glue stick, waiting for a turn on the swing, or comforting a friend who is sad are superpowers in a kindergarten classroom. We practice these daily through cooperative games and morning meetings.",
-        "Practical independence counts too: opening a lunchbox, putting on a jacket, and tidying up a work mat. At Fable, children practice these rituals so the first week of kindergarten feels like a victory lap, not a leap off a cliff.",
+        "Practical independence counts too: opening a lunchbox, putting on a jacket, and tidying up a work mat. At Sunrise, children practice these rituals so the first week of kindergarten feels like a victory lap, not a leap off a cliff.",
         "If you are unsure, bring your child in for a visit. Our teachers will happily observe, answer questions, and help you decide — kindergarten readiness is a conversation, not an exam.",
       ],
     },
@@ -310,7 +310,7 @@ const en = {
       date: "Sep 30, 2026",
       readTime: "5 min read",
       body: [
-        "A lunchbox that returns home untouched is the quiet tragedy of every parent. At Fable, our chef builds meals around a simple equation: one protein, one whole grain, one fruit, one veggie, one treat — and a color your child picked out themselves.",
+        "A lunchbox that returns home untouched is the quiet tragedy of every parent. At Sunrise, our chef builds meals around a simple equation: one protein, one whole grain, one fruit, one veggie, one treat — and a color your child picked out themselves.",
         "Color is the secret. Three or more colors in the box dramatically increases the odds it gets eaten. Yes, rainbow fruit skewers are strategic. So is cookie-cutter sandwich diplomacy.",
         "Keep portions toddler-sized. A star-shaped half sandwich beats a half-eaten giant sub every single time. And pack water — juice boxes crowd out the vegetables.",
         "Our kitchen serves the same philosophy daily: whole wheat, fresh produce, and zero refined sugar until 3 PM snack. Parents get the full weekly menu in the Friday newsletter — steal any idea you like.",
@@ -327,7 +327,7 @@ const en = {
   },
 
   newsletter: {
-    kicker: "The Fable Family Newsletter",
+    kicker: "The Sunrise Family Newsletter",
     title: "Monthly menus, milestone tips & open-house invites — straight to your inbox.",
     placeholder: "you@example.com",
     button: "Join",
@@ -343,7 +343,7 @@ const en = {
     visitUs: "Visit Us",
     parentFaq: "Parent FAQ",
     callCta: "Call to Book a Tour",
-    madeWith: "Made with love for tiny humans · A Next.js theme inspired by the Fable demo",
+    madeWith: "Made with love for tiny humans · a Next.js site made with love for tiny humans",
     rights: "All rights reserved.",
   },
 
@@ -369,7 +369,7 @@ const en = {
     storyTitle: "From One Little Room to a Kindergarten Family",
     paragraphs: [
       "In 1998, Maria Alvarez opened a single classroom above her bakery with six children, a guinea pig named Captain Carrot, and one conviction: if children feel safe and adored, learning happens on its own.",
-      "Twenty-five years and 850+ graduates later, Fable is a four-classroom village with an art studio, a garden, a GPS-tracked bus and a chef who hides spinach in everything. The guinea pig’s grandchildren still greet each new Little Lamb at the door.",
+      "Twenty-five years and 850+ graduates later, Sunrise is a four-classroom village with an art studio, a garden, a GPS-tracked bus and a chef who hides spinach in everything. The guinea pig’s grandchildren still greet each new Little Lamb at the door.",
     ],
     quote: "“We don't raise students. We raise wonderers — and wonderers become readers, scientists and kind humans.”",
     valuesKicker: "What We Believe",
@@ -406,7 +406,7 @@ const en = {
       "GPS-tracked door-to-door bus service, 7:30–9:00 AM and 3:30–6:00 PM.",
       "Koramangala 5th Block metro — exit, left at the little blue bakery, 2 minutes on foot.",
     ],
-    mapAria: "Illustrated map — Fable Kindergarten, 42 Lotus Avenue, next to Lotus Park",
+    mapAria: "Illustrated map — Sunrise Daycare, 42 Lotus Avenue, next to Lotus Park",
     streetName: "LOTUS AVENUE",
     parkName: "LOTUS PARK",
   },
@@ -420,7 +420,7 @@ const en = {
     childClass: "Child’s Class (Optional)",
     childClassDefault: "Not sure yet — help me choose",
     message: "Your Message *",
-    messagePlaceholder: "Hi Fable! We'd love to book a tour for our two-year-old…",
+    messagePlaceholder: "Hi Sunrise! We'd love to book a tour for our two-year-old…",
     send: "Send Message",
     sending: "Sending…",
     sentTitle: "Message Received!",
@@ -433,7 +433,7 @@ const en = {
   },
 
   shop: {
-    kicker: "The Fable Shop",
+    kicker: "The Sunrise Shop",
     title: "Books, Blocks & Tiny Treasures",
     sub: "Everything from the shelf your child already loves — delivered with a crayon drawing.",
     filterAll: "All",
@@ -459,11 +459,11 @@ const en = {
     deliveryInfo: "Delivered in 2–3 school days across Bengaluru",
     secureCheckout: "Cash/UPI on delivery · no online payment needed",
     relatedTitle: "You may also like",
-    relatedSub: "More little treasures from the Fable shelf.",
+    relatedSub: "More little treasures from the Sunrise shelf.",
     sku: "SKU",
   },
   cart: {
-    kicker: "The Fable Shop",
+    kicker: "The Sunrise Shop",
     title: "Manage Cart",
     empty: "Your cart is empty — the toys are waiting!",
     emptyCta: "Explore the Shop",
@@ -573,7 +573,7 @@ const en = {
   },
 
   orders: {
-    kicker: "Your Fable Orders",
+    kicker: "Your Sunrise Orders",
     title: "My Orders",
     crumb: "Orders",
     sub: "Orders placed on this device — saved for easy reference.",
@@ -608,8 +608,8 @@ const hi: Dictionary = {
     hours: "सोम–शुक्र · सुबह 7:00 – शाम 6:00",
   },
   logo: {
-    aria: "फेबल — बच्चों की पाठशाला, होम",
-    tagline: "बच्चों की पाठशाला",
+    aria: "सनराइज़ डेकेयर — जहाँ छोटे सितारे उगते हैं, होम",
+    tagline: "जहाँ छोटे सितारे उगते हैं",
   },
   header: {
     openMenu: "मेन्यू खोलें",
@@ -622,10 +622,10 @@ const hi: Dictionary = {
 
   hero: {
     slides: [
-      { kicker: "स्वागत है फेबल में!", lineOne: "परफेक्ट शिक्षा", accent: "आपके बच्चे के लिए", sub: "कोरमंगला में खेल-आधारित किंडरगार्टन और डेकेयर — छोटी कक्षाएं, बड़ी कल्पनाएं और घर जैसा प्यार।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/hero-play.jpg", alt: "फेबल किंडरगार्टन में नरम चटाई पर खेलते सीखने वाली छोटी उम्र की बच्ची" },
+      { kicker: "स्वागत है सनराइज़ में!", lineOne: "परफेक्ट शिक्षा", accent: "आपके बच्चे के लिए", sub: "कोरमंगला में खेल-आधारित किंडरगार्टन और डेकेयर — छोटी कक्षाएं, बड़ी कल्पनाएं और घर जैसा प्यार।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/hero-play.jpg", alt: "सनराइज़ किंडरगार्टन में नरम चटाई पर खेलते सीखने वाली छोटी उम्र की बच्ची" },
       { kicker: "रचनात्मक कला और खेल!", lineOne: "जहां छोटे दिमाग", accent: "जन्म लेते हैं", sub: "रंग, मिट्टी, संगीत और कीचड़ भरे खेल हर दिन — क्योंकि छोटे दिमाग हाथों से सबसे बेहतर सीखते हैं।", cta: "कक्षाएं अंदर से देखें", href: "/classes", image: "/images/hero-paint.jpg", alt: "आर्ट स्टूडियो के बाद रंगों से लथपथ मुस्कुराती बच्ची" },
       { kicker: "सुरक्षित और प्रेमभरी देखभाल!", lineOne: "सुरक्षित घर", accent: "घर से दूर", sub: "CCTV-सुरक्षित कैंपस, प्रमाणित शिक्षक और यहीं बना ताज़ा भोजन — ताकि आप निश्चिंत रहें और बच्चा खिले।", cta: "हमारे शिक्षकों से मिलें", href: "/about", image: "/images/hero-sun.jpg", alt: "किंडरगार्टन जाते हुए खुशमिजाज छोटी बच्ची" },
-      { kicker: "फेबल का वादा!", lineOne: "बड़े सपने", accent: "छोटे हाथों से शुरू होते हैं", sub: "छोटी कक्षाओं में खेल-आधारित शिक्षा — जहाँ जिज्ञासा बोई जाती है और आत्मविश्वास खिलता है।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/park.jpg", alt: "फेबल के धूप भरे बगीचे में हँसते और खेलते बच्चे" },
+      { kicker: "सनराइज़ का वादा!", lineOne: "बड़े सपने", accent: "छोटे हाथों से शुरू होते हैं", sub: "छोटी कक्षाओं में खेल-आधारित शिक्षा — जहाँ जिज्ञासा बोई जाती है और आत्मविश्वास खिलता है।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/park.jpg", alt: "सनराइज़ के धूप भरे बगीचे में हँसते और खेलते बच्चे" },
     ],
     prevSlide: "पिछला स्लाइड",
     nextSlide: "अगला स्लाइड",
@@ -638,7 +638,7 @@ const hi: Dictionary = {
   },
 
   slogan: {
-    kicker: "फेबल का वादा",
+    kicker: "सनराइज़ का वादा",
     lineOne: "बड़े सपने",
     lineTwo: "छोटे हाथों से शुरू होते हैं।",
     body: "धैर्यपूर्ण, खेल-आधारित सीखने के पच्चीस साल — क्योंकि बचपन कोई दौड़ नहीं, एक बगीचा है।",
@@ -647,7 +647,7 @@ const hi: Dictionary = {
   },
 
   welcome: {
-    kicker: "फेबल में आपका स्वागत है",
+    kicker: "सनराइज़ में आपका स्वागत है",
     title: "जहां हर बच्चा चमचमाता है",
     body: "हम आपकी उम्र के आधार पर चार कक्षाएं चलाते हैं — बारह महीने से पांच साल तक के बच्चों के लिए, ताकि हर बच्चे को देखा, सुना और सराहा जाए। हमारा दिन मोंटेसरी सामग्री, बाहरी रोमांच, कहानी सुनाना और हां — खूब सारा पेंट से भरा होता है।",
     checklist: [
@@ -664,7 +664,7 @@ const hi: Dictionary = {
   },
 
   homeClasses: {
-    kicker: "फेबल को जानें",
+    kicker: "सनराइज़ को जानें",
     title: "हमारी कक्षाएं और आयु वर्ग",
     sub: "चार प्यार से छोटे-आकार के कक्षा-कमरे, हर विकास के अपने चरण के चारों ओर डिज़ाइन किए गए। अनुपात, फीस और सुविधाएं देखने के लिए कार्ड पर टैप करें।",
     viewAll: "कक्षाओं की पूरी जानकारी",
@@ -751,7 +751,7 @@ const hi: Dictionary = {
       { q: "क्या प्रवेश शुल्क वापस मिलता है?", a: "नहीं — ₹25,000 का प्रवेश शुल्क एक बार का है और वापस नहीं मिलता। इसमें पंजीकरण और बच्चे की वेलकम किट शामिल है।" },
       { q: "क्या मैं तिमाही की जगह मासिक भुगतान कर सकता/सकती हूं?", a: "हां। ट्यूशन मासिक या तिमाही दोनों तरह से दी जा सकती है; तिमाही हमारा डिफ़ॉल्ट बिलिंग चक्र है।" },
       { q: "क्या भोजन या गतिविधियों के अलग पैसे लगते हैं?", a: "नहीं। नाश्ता, लंच, दो स्नैक, सीखने की सामग्री और गतिविधि खर्च — सब ट्यूशन में शामिल हैं।" },
-      { q: "भाई-बहन छूट कैसे लागू होती है?", a: "फेबल में पढ़ने वाले दूसरे बच्चे की मासिक ट्यूशन पर 10% छूट मिलती है।" },
+      { q: "भाई-बहन छूट कैसे लागू होती है?", a: "सनराइज़ में पढ़ने वाले दूसरे बच्चे की मासिक ट्यूशन पर 10% छूट मिलती है।" },
       { q: "क्या परिवहन शामिल है?", a: "घर-से-घर बस वैकल्पिक है — ₹2,500 प्रति माह। कोरमंगला के कई परिवार इसे दोनों तरफ इस्तेमाल करते हैं।" },
     ],
     ctaTitle: "फैसले से पहले हमसे मिलिए",
@@ -761,7 +761,7 @@ const hi: Dictionary = {
 
   features: {
     kicker: "अभिभावक हमें क्यों पसंद करते हैं",
-    title: "हर दिन, फेबल का वादा",
+    title: "हर दिन, सनराइज़ का वादा",
     items: [
       { label: "सुरक्षित और सुरक्षा", desc: "CCTV, सुरक्षित एंट्री और आपातकालीन अभ्यास" },
       { label: "प्रमाणित शिक्षक", desc: "अर्ली-इयर्स डिग्रियां और CPR/फर्स्ट एड" },
@@ -774,10 +774,10 @@ const hi: Dictionary = {
 
   day: {
     kicker: "साप्ताहिक छंद",
-    title: "फेबल में एक दिन",
+    title: "सनराइज़ में एक दिन",
     sub: "पूर्वानुमेय, सुकून भरा रूटीन — और आश्चर्य के लिए जगह। दिन चुनें, टाइमटेबल देखें — और आज का शेफ-पकाया मेनू।",
     fullDay: "पूरे दिन का प्रोग्राम",
-    dayAt: "फेबल में {day}",
+    dayAt: "सनराइज़ में {day}",
     chefsMenu: "शेफ का मेनू",
     cookedFresh: "हर सुबह साइट पर ताजा पकाया जाता है · नट-फ्री रसोई",
     mealsNote: "साबुत अनाज, ताजा उपज, शाम 3 बजे से पहले रिफाइंड चीनी नहीं। साप्ताहिक मेनू हर शुक्रवार को अभिभावकों को ईमेल किया जाता है।",
@@ -808,7 +808,7 @@ const hi: Dictionary = {
   },
 
   gallery: {
-    kicker: "फेबल में जीवन",
+    kicker: "सनराइज़ में जीवन",
     title: "छोटे पल, बड़ी यादें",
     captions: [
       "पार्क में बाहरी साहसिक दिवस",
@@ -826,13 +826,13 @@ const hi: Dictionary = {
   },
 
   testimonials: {
-    kicker: "अभिभावक फेबल को प्यार करते हैं",
+    kicker: "अभिभावक सनराइज़ को प्यार करते हैं",
     title: "सिर्फ हमारी बात मत मानिए",
     items: [
-      { quote: "फेबल ने हमारी शर्मीली बेटी को आत्मविश्वासी, गाने वाली, किताब-प्रेमी बच्ची बना दिया। शिक्षक हर छोटी बात देखती हैं — और हमें बताती हैं।", name: "Sarah Mitchell", role: "एमा की माँ · रेनबो आर्टिस्ट्स" },
+      { quote: "सनराइज़ ने हमारी शर्मीली बेटी को आत्मविश्वासी, गाने वाली, किताब-प्रेमी बच्ची बना दिया। शिक्षक हर छोटी बात देखती हैं — और हमें बताती हैं।", name: "Sarah Mitchell", role: "एमा की माँ · रेनबो आर्टिस्ट्स" },
       { quote: "रोज की फोटो, प्यार से भरा लंच मेनू, शांत झपकी का रूटीन — सब कुछ सोच-समझकर बना है। हमारा बेटा हर सुबह दौड़कर दरवाज़े पर पहुंचता है। इससे बड़ा सच नहीं है।", name: "David Okafor", role: "नोआ के पिता · लिटिल एक्सप्लोरर्स" },
-      { quote: "हमने छह प्रीस्कूल देखे। फेबल इकलौता था जहां बच्चे सचमुच खुश दिखते थे और शिक्षक हर बच्चे का नाम जानती थीं। हमने पीछे मुड़कर नहीं देखा।", name: "Priya Raman", role: "आयान की माँ · शाइनिंग स्टार्स" },
-      { quote: "लिटिल लैम्ब्स से ग्रेजुएशन तक, फेबल हमारे साथ बड़ा हुआ। स्कूल-तैयारी पोर्टफोलियो ने किंडरगार्टन प्लेसमेंट पूरी तरह चिंतामुक्त कर दिया।", name: "Jennifer & Mark Alvarez", role: "लुकास के अभिभावक · लिटिल एक्सप्लोरर्स" },
+      { quote: "हमने छह प्रीस्कूल देखे। सनराइज़ इकलौता था जहां बच्चे सचमुच खुश दिखते थे और शिक्षक हर बच्चे का नाम जानती थीं। हमने पीछे मुड़कर नहीं देखा।", name: "Priya Raman", role: "आयान की माँ · शाइनिंग स्टार्स" },
+      { quote: "लिटिल लैम्ब्स से ग्रेजुएशन तक, सनराइज़ हमारे साथ बड़ा हुआ। स्कूल-तैयारी पोर्टफोलियो ने किंडरगार्टन प्लेसमेंट पूरी तरह चिंतामुक्त कर दिया।", name: "Jennifer & Mark Alvarez", role: "लुकास के अभिभावक · लिटिल एक्सप्लोरर्स" },
     ],
     prev: "पिछली प्रशंसा",
     next: "अगली प्रशंसा",
@@ -845,7 +845,7 @@ const hi: Dictionary = {
     categoryLabel: { News: "समाचार", "Parenting Tips": "पेरेंटिंग टिप्स", Recipes: "रेसिपी" } as Record<string, string>,
   },
   blog: {
-    kicker: "फेबल ब्लॉग",
+    kicker: "सनराइज़ ब्लॉग",
     title: "हमारी कक्षाओं की कहानियां",
     crumb: "ब्लॉग",
     filterAll: "सभी",
@@ -871,7 +871,7 @@ const hi: Dictionary = {
         "हर सितंबर में अभिभावक वही सवाल पूछते हैं: क्या मेरा बच्चा सचमुच तैयार है? ईमानदार जवाब यह है कि तैयारी कोई एक मील का पत्थर नहीं है — यह छोटे-छोटे रोजमर्रा के कौशलों का एक नक्षत्र है, जो हर बच्चे में अलग समय पर खिलता है।",
         "हमारे लिटिल एक्सप्लोरर्स शिक्षक पहले जिज्ञासा को देखते हैं। जो बच्चा दिन में एक दर्जन बार 'क्यों?' पूछता है, दो चरणों वाला निर्देश निभाता है, और दस मिनट तक चित्र-पुस्तक के साथ बैठ सकता है — वह वही मांसपेशियां बना रहा है जिन्हें कक्षा फ्लेक्स करती है।",
         "सामाजिक तैयारी भी उतनी ही महत्वपूर्ण है। ग्लू स्टिक बांटना, झूले की बारी का इंतजार, या दुखी दोस्त को दिलासा देना — ये कक्षा में सुपरपावर हैं। हम इन्हें सहयोगी खेलों और सुबह की बैठकों के जरिए रोज अभ्यास करते हैं।",
-        "व्यावहारिक स्वतंत्रता भी मायने रखती है: लंच बॉक्स खोलना, जैकेट पहनना, काम की चटाई साफ करना। फेबल में बच्चे इन रस्मों का अभ्यास करते हैं ताकि कक्षा का पहला हफ्ता जीत की दौड़ जैसा लगे।",
+        "व्यावहारिक स्वतंत्रता भी मायने रखती है: लंच बॉक्स खोलना, जैकेट पहनना, काम की चटाई साफ करना। सनराइज़ में बच्चे इन रस्मों का अभ्यास करते हैं ताकि कक्षा का पहला हफ्ता जीत की दौड़ जैसा लगे।",
         "अगर आप असमंजस में हैं, अपने बच्चे को एक विजिट के लिए लाइए। हमारे शिक्षक ख़ुशी से देखेंगी, सवालों के जवाब देंगी, और फैसला लेने में मदद करेंगी — तैयारी एक बातचीत है, परीक्षा नहीं।",
       ],
     },
@@ -897,7 +897,7 @@ const hi: Dictionary = {
       date: "30 सितंबर 2026",
       readTime: "5 मिनट",
       body: [
-        "जो लंचबॉक्स बिना छुआ लौटे, वह हर अभिभावक का मौन दुख है। फेबल में हमारे शेफ एक साधारण समीकरण पर भोजन बनाते हैं: एक प्रोटीन, एक साबुत अनाज, एक फल, एक सब्जी, एक मीठा — और बच्चे द्वारा चुना गया एक रंग।",
+        "जो लंचबॉक्स बिना छुआ लौटे, वह हर अभिभावक का मौन दुख है। सनराइज़ में हमारे शेफ एक साधारण समीकरण पर भोजन बनाते हैं: एक प्रोटीन, एक साबुत अनाज, एक फल, एक सब्जी, एक मीठा — और बच्चे द्वारा चुना गया एक रंग।",
         "रंग ही रहस्य है। डिब्बे में तीन या उससे ज्यादा रंग हों तो उसे खाने की संभावना बहुत बढ़ जाती है। हां, इंद्रधनुषी फल स्क्यूअर्स रणनीतिक हैं। कुकी-कटर सैंडविच डिप्लोमेसी भी।",
         "हिस्से बच्चे के आकार के रखें। स्टार के आकार का आधा सैंडविच आधी-अधूरी विशाल सैंडविच से हर बार बेहतर है। और पानी की बोतल रखें — जूस बॉक्स सब्जियों की जगह ले लेते हैं।",
         "हमारी रसोई भी रोज वही दर्शन परोसती है: साबुत गेहूं, ताजा उपज, और शाम 3 बजे के स्नैक से पहले शून्य रिफाइंड चीनी। अभिभावकों को पूरी साप्ताहिक मेनू शुक्रवार के न्यूज़लेटर में मिलती है — कोई भी विचार चुरा लीजिए।",
@@ -914,7 +914,7 @@ const hi: Dictionary = {
   },
 
   newsletter: {
-    kicker: "फेबल फैमिली न्यूज़लेटर",
+    kicker: "सनराइज़ फैमिली न्यूज़लेटर",
     title: "मासिक मेनू, माइलस्टोन टिप्स और ओपन-हाउस न्योते — सीधे आपके इनबॉक्स में।",
     placeholder: "you@example.com",
     button: "जुड़ें",
@@ -930,7 +930,7 @@ const hi: Dictionary = {
     visitUs: "हमसे मिलें",
     parentFaq: "अभिभावक FAQ",
     callCta: "दौरा बुक करने के लिए कॉल करें",
-    madeWith: "छोटे इंसानों के लिए प्यार से बनाया गया · Fable डेमो से प्रेरित एक Next.js थीम",
+    madeWith: "छोटे इंसानों के लिए प्यार से बनाया गया · Sunrise डेमो से प्रेरित एक Next.js थीम",
     rights: "सर्वाधिकार सुरक्षित।",
   },
 
@@ -956,7 +956,7 @@ const hi: Dictionary = {
     storyTitle: "एक छोटे कमरे से किंडरगार्टन परिवार तक",
     paragraphs: [
       "1998 में मारिया अल्वारेज़ ने अपनी बेकरी के ऊपर एक कक्षा खोली — छह बच्चे, कैप्टन कैरट नाम का एक गिला पिग, और एक विश्वास: अगर बच्चे सुरक्षित और प्रिय महसूस करें, तो सीखना खुद हो जाता है।",
-      "पच्चीस साल और 850+ स्नातकों के बाद, फेबल एक चार-कक्षीय गांव है जिसमें आर्ट स्टूडियो, गार्डन, GPS-ट्रैक्ड बस और एक शेफ है जो हर चीज़ में पालक छिपाता है। गिला पिग के पोते-पोतियां आज भी हर नए लिटिल लैंब का दरवाज़े पर स्वागत करते हैं।",
+      "पच्चीस साल और 850+ स्नातकों के बाद, सनराइज़ एक चार-कक्षीय गांव है जिसमें आर्ट स्टूडियो, गार्डन, GPS-ट्रैक्ड बस और एक शेफ है जो हर चीज़ में पालक छिपाता है। गिला पिग के पोते-पोतियां आज भी हर नए लिटिल लैंब का दरवाज़े पर स्वागत करते हैं।",
     ],
     quote: "“हम छात्र नहीं पालते। हम जिज्ञासु लोग पालते हैं — और जिज्ञासु लोग पढ़ने वाले, वैज्ञानिक और दयालु इंसान बनते हैं।”",
     valuesKicker: "हमारा विश्वास",
@@ -992,7 +992,7 @@ const hi: Dictionary = {
       "GPS-ट्रैक्ड घर-से-घर बस सेवा, सुबह 7:30–9:00 और शाम 3:30–6:00।",
       "कोरमंगला 5th ब्लॉक मेट्रो — बाहर निकलें, छोटी नीली बेकरी पर बायें, 2 मिनट पैदल।",
     ],
-    mapAria: "फेबल किंडरगार्टन का चित्रित नक्शा — 42 लोटस एवेन्यू, लोटस पार्क के बगल में",
+    mapAria: "सनराइज़ किंडरगार्टन का चित्रित नक्शा — 42 लोटस एवेन्यू, लोटस पार्क के बगल में",
     streetName: "LOTUS AVENUE",
     parkName: "LOTUS PARK",
   },
@@ -1006,7 +1006,7 @@ const hi: Dictionary = {
     childClass: "बच्चे की कक्षा (वैकल्पिक)",
     childClassDefault: "अभी पता नहीं — चुनने में मदद करें",
     message: "आपका संदेश *",
-    messagePlaceholder: "हाय फेबल! हम अपने दो साल के बच्चे के लिए दौरा बुक करना चाहते हैं…",
+    messagePlaceholder: "हाय सनराइज़! हम अपने दो साल के बच्चे के लिए दौरा बुक करना चाहते हैं…",
     send: "संदेश भेजें",
     sending: "भेजे जा रहे हैं…",
     sentTitle: "संदेश मिल गया!",
@@ -1019,7 +1019,7 @@ const hi: Dictionary = {
   },
 
   shop: {
-    kicker: "फेबल दुकान",
+    kicker: "सनराइज़ दुकान",
     title: "किताबें, ब्लॉक्स और छोटे खजाने",
     sub: "वही सब कुछ जो आपके बच्चे को शेल्फ पर पहले से पसंद है — क्रेयॉन के चित्र के साथ डिलीवर।",
     filterAll: "सभी",
@@ -1045,11 +1045,11 @@ const hi: Dictionary = {
     deliveryInfo: "बेंगलुरु में 2–3 स्कूल दिनों में डिलीवरी",
     secureCheckout: "डिलीवरी पर नकद/UPI · ऑनलाइन भुगतान की ज़रूरत नहीं",
     relatedTitle: "आपको ये भी पसंद आ सकते हैं",
-    relatedSub: "फेबल शेल्फ से कुछ और छोटे खजाने।",
+    relatedSub: "सनराइज़ शेल्फ से कुछ और छोटे खजाने।",
     sku: "SKU",
   },
   cart: {
-    kicker: "फेबल दुकान",
+    kicker: "सनराइज़ दुकान",
     title: "कार्ट संभालें",
     empty: "आपका कार्ट खाली है — खिलौने इंतज़ार कर रहे हैं!",
     emptyCta: "दुकान देखें",
@@ -1159,7 +1159,7 @@ const hi: Dictionary = {
   },
 
   orders: {
-    kicker: "आपके फेबल ऑर्डर",
+    kicker: "आपके सनराइज़ ऑर्डर",
     title: "मेरे ऑर्डर",
     crumb: "ऑर्डर",
     sub: "इस डिवाइस पर किए गए ऑर्डर — आसानी से देखने के लिए सहेजे गए।",

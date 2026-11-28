@@ -134,7 +134,7 @@ export async function getAdminOverview(): Promise<OverviewData | null> {
       })),
     };
   } catch (error) {
-    console.error("[fable] admin overview failed →", error);
+    console.error("[sunrise] admin overview failed →", error);
     return null;
   }
 }

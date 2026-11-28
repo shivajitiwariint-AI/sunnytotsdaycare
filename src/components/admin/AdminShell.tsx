@@ -75,7 +75,7 @@ export default function AdminShell({
         <Sun size={26} strokeWidth={2.4} />
       </span>
       <span className="leading-tight">
-        <span className="block font-lato text-xl font-black tracking-tight text-white">Fable</span>
+        <span className="block font-lato text-xl font-black tracking-tight text-white">Sunrise</span>
         <span className="block font-handlee text-sm text-sun">Admin Studio</span>
       </span>
     </Link>

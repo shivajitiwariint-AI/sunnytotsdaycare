@@ -23,7 +23,7 @@ async function ignoreDuplicate(sql: string) {
     const code = (error as { code?: string }).code;
     // 1060 = duplicate column, 1061 = duplicate key, 1091 = missing column
     if (code !== "ER_DUP_FIELDNAME" && code !== "ER_DUP_KEYNAME" && code !== "ER_CANT_DROP_FIELD_OR_KEY") {
-      console.warn("[fable] admin schema:", (error as Error).message);
+      console.warn("[sunrise] admin schema:", (error as Error).message);
     }
   }
 }

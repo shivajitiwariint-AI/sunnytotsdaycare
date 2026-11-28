@@ -20,7 +20,7 @@ export default async function AdminBlogPage({
   try {
     posts = await listAdminPosts();
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] blog list failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] blog list failed →", error);
     dbError = true;
   }
 

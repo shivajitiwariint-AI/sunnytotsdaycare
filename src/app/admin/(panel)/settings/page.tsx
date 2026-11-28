@@ -12,7 +12,7 @@ export default async function AdminSettingsPage() {
   try {
     settings = await getAdminSettings();
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] settings load failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] settings load failed →", error);
     throw error;
   }
 

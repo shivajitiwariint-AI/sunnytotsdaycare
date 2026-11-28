@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-//  Fable Shop — product catalog (single source of truth)
+//  Sunrise Shop — product catalog (single source of truth)
 //  Mirrors the `products` table seeded by database/schema.sql.
 //  Used as a graceful fallback if the MySQL database is offline.
 // ─────────────────────────────────────────────────────────────
@@ -64,7 +64,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 6, slug: "fable-sipper-bottle",
-    nameEn: "Fable Sipper Bottle — 350 ml", nameHi: "फेबल सिपर बोतल — 350 ml",
+    nameEn: "Sunrise Sipper Bottle — 350 ml", nameHi: "सनराइज़ सिपर बोतल — 350 ml",
     descriptionEn: "Leak-proof, BPA-free and dishwasher safe — in forest green.",
     descriptionHi: "लीक-प्रूफ, BPA-मुक्त और डिशवॉशर सेफ — फारेस्ट ग्रीन में।",
     category: "mealtime", priceInr: 349, stock: 120, image: "/images/product-bottle.jpg",
@@ -72,7 +72,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 7, slug: "fable-trail-backpack",
-    nameEn: "Fable Trail Backpack", nameHi: "फेबल ट्रेल बैकपैक",
+    nameEn: "Sunrise Trail Backpack", nameHi: "सनराइज़ ट्रेल बैकपैक",
     descriptionEn: "Canvas, leather-trim, fits a water bottle, tiffin and one secret rock.",
     descriptionHi: "कैनवस और लेदर ट्रिम — बोतल, टिफिन और एक छुपा हुआ पत्थर, सब समा जाए।",
     category: "wear", priceInr: 1799, stock: 30, image: "/images/product-backpack.jpg",

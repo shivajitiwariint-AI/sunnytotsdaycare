@@ -14,7 +14,7 @@ export default async function AdminSubscribersPage() {
   try {
     subscribers = await getAdminSubscribers();
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] subscribers list failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] subscribers list failed →", error);
     dbError = true;
   }
 
@@ -22,7 +22,7 @@ export default async function AdminSubscribersPage() {
     <div>
       <AdminPageHeader
         title="Subscribers"
-        subtitle="Parents who signed up for the Fable newsletter."
+        subtitle="Parents who signed up for the Sunrise newsletter."
         action={<DownloadSubscribersButton subscribers={subscribers.map((s) => s.email)} />}
       />
 

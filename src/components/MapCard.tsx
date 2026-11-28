@@ -56,7 +56,7 @@ export default function MapCard() {
           <circle cx="272.8" cy="104.2" r="0.9" fill="#3f3a33" />
           <circle cx="277.2" cy="104.2" r="0.9" fill="#3f3a33" />
           <path d="M272.6 108.4c1.5 1.6 3.3 1.6 4.8 0" stroke="#3f3a33" strokeWidth="1.1" fill="none" strokeLinecap="round" />
-          <text x="275" y="141" textAnchor="middle" fontSize="9" fontWeight="900" fill="#ffffff" fontFamily="Lato, sans-serif" letterSpacing="1">FABLE</text>
+          <text x="275" y="141" textAnchor="middle" fontSize="8.5" fontWeight="900" fill="#ffffff" fontFamily="Lato, sans-serif" letterSpacing="1">SUNRISE</text>
         </g>
 
         {/* pin */}

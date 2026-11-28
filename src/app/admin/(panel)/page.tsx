@@ -54,7 +54,7 @@ export default async function AdminDashboardPage() {
   if (!data) {
     return (
       <div>
-        <AdminPageHeader title="Dashboard" subtitle="Fable operations at a glance." />
+        <AdminPageHeader title="Dashboard" subtitle="Sunrise operations at a glance." />
         <div className="rounded-3xl border border-berry/30 bg-white p-6">
           <h2 className="flex items-center gap-2 font-lato text-lg font-black text-berry-dark">
             <TriangleAlert size={20} /> Can&apos;t reach MySQL
@@ -78,7 +78,7 @@ export default async function AdminDashboardPage() {
   return (
     <div>
       <AdminPageHeader
-        title="Good morning, Fable"
+        title="Good morning, Sunrise"
         subtitle={today}
         action={
           <>

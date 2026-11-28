@@ -188,7 +188,7 @@ export default function ContentEditor({
   };
 
   const onReset = () => {
-    if (!window.confirm("Restore this section to the original Fable copy? Your edits will be lost.")) return;
+    if (!window.confirm("Restore this section to the original Sunrise copy? Your edits will be lost.")) return;
     startTransition(async () => {
       setBusy("saving");
       const result = await resetContentAction(pageKey, sectionKey);

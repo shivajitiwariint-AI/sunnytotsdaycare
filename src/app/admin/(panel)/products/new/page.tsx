@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "New Product" };
 export default function NewProductPage() {
   return (
     <div>
-      <AdminPageHeader title="New product" subtitle="Add a new item to the Fable shop catalogue." />
+      <AdminPageHeader title="New product" subtitle="Add a new item to the Sunrise shop catalogue." />
       <ProductForm />
     </div>
   );

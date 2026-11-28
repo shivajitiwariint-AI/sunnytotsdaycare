@@ -30,7 +30,7 @@ export default function LoginForm() {
             name="email"
             required
             autoComplete="username"
-            placeholder="admin@fable.local"
+            placeholder="admin@sunrisedaycare.local"
             className={`${field} pl-11`}
           />
         </span>
@@ -70,7 +70,7 @@ export default function LoginForm() {
 
       <div className="mt-5 rounded-2xl border border-sun/40 bg-sun-soft/40 px-4 py-3 text-center text-[11px] leading-relaxed text-yellow-800">
         <p className="font-black uppercase tracking-widest">Demo credentials</p>
-        <p className="mt-1 font-mono text-xs">admin@fable.local · fable-admin</p>
+        <p className="mt-1 font-mono text-xs">admin@sunrisedaycare.local · fable-admin</p>
         <p className="mt-1 text-[10px] opacity-80">Change these in <code>.env.local</code> before deploying.</p>
       </div>
     </form>

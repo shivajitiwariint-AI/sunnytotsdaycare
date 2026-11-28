@@ -68,7 +68,7 @@ export default async function AdminPagesIndexPage() {
           <p className="font-handlee text-lg leading-none text-sun">How the CMS works</p>
           <p className="mt-1 max-w-2xl text-xs leading-relaxed text-cream/80">
             Pick a page, edit its sections in English and Hindi, and hit Save — the live site updates immediately.
-            Don&apos;t like a change? Reset any section back to the original Fable copy.
+            Don&apos;t like a change? Reset any section back to the original Sunrise copy.
           </p>
         </div>
         <div className="shrink-0 rounded-2xl border border-white/15 bg-white/5 px-4 py-3 text-center">

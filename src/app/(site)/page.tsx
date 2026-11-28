@@ -6,7 +6,7 @@ import { getSiteSettings } from "@/lib/content";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings();
   return {
-    title: `${settings.name} — Children Kindergarten & Daycare in Bengaluru`,
+    title: `${settings.name} — Play-Based Daycare & Preschool in Bengaluru`,
     description: settings.seo.description,
   };
 }

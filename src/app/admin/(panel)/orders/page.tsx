@@ -24,7 +24,7 @@ export default async function AdminOrdersPage({
   try {
     result = await getAdminOrders({ status, q, page });
   } catch (error) {
-    if (!isPrerenderAbort(error)) console.error("[fable] orders list failed →", error);
+    if (!isPrerenderAbort(error)) console.error("[sunrise] orders list failed →", error);
     dbError = true;
   }
 

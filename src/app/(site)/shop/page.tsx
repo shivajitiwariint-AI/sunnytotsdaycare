@@ -6,7 +6,7 @@ import { getProducts } from "@/lib/products";
 export const metadata: Metadata = {
   title: "Shop — Books, Blocks & Tiny Treasures",
   description:
-    "The Fable Kindergarten shop in Koramangala, Bengaluru: wooden trains, building blocks, paint sets, sipper bottles and backpacks. Cash/UPI on delivery, free delivery above ₹999.",
+    "The Sunrise Daycare shop in Koramangala, Bengaluru: wooden trains, building blocks, paint sets, sipper bottles and backpacks. Cash/UPI on delivery, free delivery above ₹999.",
 };
 
 async function ShopLoader() {
