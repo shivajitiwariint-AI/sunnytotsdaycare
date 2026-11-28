@@ -16,7 +16,7 @@ export default function TopBar() {
 
   return (
     <div className="hidden border-b border-ink/10 bg-paper text-[12px] text-ink-soft md:block">
-      <div className="flex w-full items-center justify-between gap-4 px-4 py-1.5 sm:px-6 lg:px-10">
+      <div className="flex w-full items-center justify-end gap-4 px-4 py-1.5 sm:px-6 lg:px-10">
         <div className="flex items-center gap-5">
           <a href={telHref(site.phone)} className="flex items-center gap-1.5 transition-colors hover:text-tang">
             <Phone size={13} strokeWidth={2.4} className="text-tang" />

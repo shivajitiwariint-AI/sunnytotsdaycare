@@ -51,7 +51,11 @@ export default function Header() {
     >
       <div className="flex w-full items-stretch justify-between px-4 sm:px-6 lg:px-10">
         {/* logo */}
-        <Link href="/" aria-label={t.logo.aria} className="flex items-center py-2 transition-transform hover:scale-[1.03]">
+        <Link
+          href="/"
+          aria-label={t.logo.aria}
+          className="relative z-10 flex items-center py-2 transition-transform hover:scale-[1.03] md:-mt-11"
+        >
           <SunLogo />
         </Link>
 
