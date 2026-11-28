@@ -33,7 +33,7 @@ const en = {
 
   hero: {
     slides: [
-      { kicker: "Welcome to Sunrise Daycare!", lineOne: "Perfect Education", accent: "For Your Child", sub: "A play-based kindergarten and daycare in Koramangala — small classes, big imaginations and a home away from home.", cta: "Book a Free Tour", href: "/contact", image: "/images/hero-play.jpg", alt: "Toddler exploring learning toys on a soft rug at Sunrise Daycare" },
+      { kicker: "Welcome to Sunrise Daycare!", lineOne: "Perfect Education", accent: "For Your Child", sub: "A play-based kindergarten and daycare in Ghaziabad — small classes, big imaginations and a home away from home.", cta: "Book a Free Tour", href: "/contact", image: "/images/hero-play.jpg", alt: "Toddler exploring learning toys on a soft rug at Sunrise Daycare" },
       { kicker: "Creative Arts & Play!", lineOne: "Where Little Minds", accent: "Are Born", sub: "Paint, clay, music and muddy-knee adventures every day — because little minds learn best with their hands.", cta: "Peek Inside Classes", href: "/classes", image: "/images/hero-paint.jpg", alt: "Smiling girl covered in colourful paint after the art studio" },
       { kicker: "Safe & Loving Care!", lineOne: "A Safe Home", accent: "Away From Home", sub: "CCTV-secured campus, certified teachers and fresh meals cooked on-site — so you can breathe easy while they blossom.", cta: "Meet Your Teachers", href: "/about", image: "/images/hero-sun.jpg", alt: "Joyful little girl on her way to kindergarten" },
       { kicker: "The Sunrise Daycare Promise!", lineOne: "Big Dreams Start", accent: "With Small Hands", sub: "Play-based learning in beautifully small classes — where curiosity is planted and confidence blooms.", cta: "Book a Free Tour", href: "/contact", image: "/images/park.jpg", alt: "Children laughing and playing together in Sunrise's sunlit garden" },
@@ -53,8 +53,10 @@ const en = {
     lineOne: "Big dreams start",
     lineTwo: "with small hands.",
     body: "Twenty-five years of patient, playful learning — because childhood is not a race, it is a garden.",
-    quote: "Small hands. Steady hearts. Big imaginations.",
-    note: "Est. 1998 · Koramangala, Bengaluru",
+    quote: "Small steps… big dreams…",
+    promise: "Safe hands… happy hearts… bright future…",
+    tomorrow: "Happy children make a brighter tomorrow",
+    note: "Est. 1998 · Ghaziabad",
   },
 
   welcome: {
@@ -164,7 +166,7 @@ const en = {
       { q: "Can I pay monthly instead of quarterly?", a: "Yes. Tuition may be paid monthly or quarterly; quarterly is simply our default billing cycle." },
       { q: "Do you charge extra for meals or activities?", a: "No. Breakfast, lunch, two snacks, learning materials and activity costs are all included in tuition." },
       { q: "How does the sibling discount work?", a: "A 10% discount applies to the monthly tuition of the second child enrolled at Sunrise." },
-      { q: "Is transport included?", a: "The door-to-door bus is optional at ₹2,500 per month. Many Koramangala families use it both ways." },
+      { q: "Is transport included?", a: "The door-to-door bus is optional at ₹2,500 per month. Many Ghaziabad families use it both ways." },
     ],
     ctaTitle: "Visit before you decide",
     ctaBody: "Book a free tour — we'll walk you through the fee structure, inclusions and sibling discounts in person.",
@@ -175,12 +177,23 @@ const en = {
     kicker: "Why Parents Love Us",
     title: "The Sunrise Daycare Promise, Every Single Day",
     items: [
-      { label: "Safe & Secure", desc: "CCTV, secure entry & emergency drills" },
-      { label: "Certified Educators", desc: "Early-years degrees & CPR/first aid" },
-      { label: "Fresh Meals Daily", desc: "Chef-made, nut-free, weekly menus" },
-      { label: "Play-Based Learning", desc: "Montessori-inspired curriculum" },
-      { label: "Small Classes", desc: "1:3 to 1:8 ratios, always 2 adults" },
-      { label: "Door-to-Door Bus", desc: "GPS-tracked & nap-friendly seats" },
+      { label: "Safe & Clean Environment", desc: "CCTV, secure entry and daily sanitisation" },
+      { label: "Healthy & Nutritious Meals", desc: "Chef-made, nut-free, balanced weekly menus" },
+      { label: "Fun Learning Activities", desc: "Playful, hands-on discovery every day" },
+      { label: "Yoga & Meditation", desc: "Calm breathing, movement and mindful moments" },
+      { label: "Creative Arts & Crafts", desc: "Paint, clay, music and messy-masterpiece days" },
+      { label: "Social Skills & Confidence", desc: "Sharing, turn-taking and lots of praise" },
+    ],
+  },
+
+  careFor: {
+    kicker: "We Care For",
+    title: "Every Little Stage, Lovingly Covered",
+    items: [
+      { label: "Infants", ages: "6 months+", note: "Gentle care, cuddles and safe sensory play" },
+      { label: "Toddlers", ages: "1–3 years", note: "Curiosity, movement and first friendships" },
+      { label: "Preschoolers", ages: "3–5 years", note: "Play-ready learning and school readiness" },
+      { label: "After School Care", ages: "Up to 8 years", note: "Homework, hobbies and happy afternoons" },
     ],
   },
 
@@ -404,11 +417,11 @@ const en = {
     gettingThereItems: [
       "Free parent parking right at the gate — ring the buzzer, we'll wave you in.",
       "GPS-tracked door-to-door bus service, 7:30–9:00 AM and 3:30–6:00 PM.",
-      "Koramangala 5th Block metro — exit, left at the little blue bakery, 2 minutes on foot.",
+      "Ghaziabad 5th Block metro — exit, left at the little blue bakery, 2 minutes on foot.",
     ],
-    mapAria: "Illustrated map — Sunrise Daycare, 42 Lotus Avenue, next to Lotus Park",
-    streetName: "LOTUS AVENUE",
-    parkName: "LOTUS PARK",
+    mapAria: "Illustrated map — Sunrise Daycare, Chipiyana Bujurg, next to the neighbourhood park",
+    streetName: "CHIPIYANA BUJURG",
+    parkName: "LOCAL PARK",
   },
   form: {
     name: "Your Name *",
@@ -454,9 +467,9 @@ const en = {
     productPerks: [
       "Kid-safe, non-toxic materials",
       "Packed with a handwritten classroom note",
-      "Delivered in 2–3 school days across Bengaluru",
+      "Delivered in 2–3 school days across Ghaziabad",
     ],
-    deliveryInfo: "Delivered in 2–3 school days across Bengaluru",
+    deliveryInfo: "Delivered in 2–3 school days across Ghaziabad",
     secureCheckout: "Cash/UPI on delivery · no online payment needed",
     relatedTitle: "You may also like",
     relatedSub: "More little treasures from the Sunrise shelf.",
@@ -560,7 +573,7 @@ const en = {
     paymentTitle: "Payment",
     paymentValue: "Cash / UPI on delivery",
     deliveryTitle: "Delivery",
-    deliveryValue: "2–3 school days across Bengaluru",
+    deliveryValue: "2–3 school days across Ghaziabad",
     subtotal: "Subtotal",
     delivery: "Delivery",
     discount: "Coupon discount",
@@ -568,7 +581,7 @@ const en = {
     continueShopping: "Continue Shopping",
     viewOrders: "View My Orders",
     notFoundTitle: "Order not found on this device",
-    notFoundBody: "We couldn't find the details for order {orderNumber} in this browser. Call us on +91 98450 12345 and we'll help right away.",
+    notFoundBody: "We couldn't find the details for order {orderNumber} in this browser. Call us on +91 97185 76341 and we'll help right away.",
     callUs: "Call the School",
   },
 
@@ -622,7 +635,7 @@ const hi: Dictionary = {
 
   hero: {
     slides: [
-      { kicker: "स्वागत है सनराइज़ में!", lineOne: "परफेक्ट शिक्षा", accent: "आपके बच्चे के लिए", sub: "कोरमंगला में खेल-आधारित किंडरगार्टन और डेकेयर — छोटी कक्षाएं, बड़ी कल्पनाएं और घर जैसा प्यार।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/hero-play.jpg", alt: "सनराइज़ किंडरगार्टन में नरम चटाई पर खेलते सीखने वाली छोटी उम्र की बच्ची" },
+      { kicker: "स्वागत है सनराइज़ में!", lineOne: "परफेक्ट शिक्षा", accent: "आपके बच्चे के लिए", sub: "घाज़ियाबाद में खेल-आधारित किंडरगार्टन और डेकेयर — छोटी कक्षाएं, बड़ी कल्पनाएं और घर जैसा प्यार।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/hero-play.jpg", alt: "सनराइज़ किंडरगार्टन में नरम चटाई पर खेलते सीखने वाली छोटी उम्र की बच्ची" },
       { kicker: "रचनात्मक कला और खेल!", lineOne: "जहां छोटे दिमाग", accent: "जन्म लेते हैं", sub: "रंग, मिट्टी, संगीत और कीचड़ भरे खेल हर दिन — क्योंकि छोटे दिमाग हाथों से सबसे बेहतर सीखते हैं।", cta: "कक्षाएं अंदर से देखें", href: "/classes", image: "/images/hero-paint.jpg", alt: "आर्ट स्टूडियो के बाद रंगों से लथपथ मुस्कुराती बच्ची" },
       { kicker: "सुरक्षित और प्रेमभरी देखभाल!", lineOne: "सुरक्षित घर", accent: "घर से दूर", sub: "CCTV-सुरक्षित कैंपस, प्रमाणित शिक्षक और यहीं बना ताज़ा भोजन — ताकि आप निश्चिंत रहें और बच्चा खिले।", cta: "हमारे शिक्षकों से मिलें", href: "/about", image: "/images/hero-sun.jpg", alt: "किंडरगार्टन जाते हुए खुशमिजाज छोटी बच्ची" },
       { kicker: "सनराइज़ का वादा!", lineOne: "बड़े सपने", accent: "छोटे हाथों से शुरू होते हैं", sub: "छोटी कक्षाओं में खेल-आधारित शिक्षा — जहाँ जिज्ञासा बोई जाती है और आत्मविश्वास खिलता है।", cta: "मुफ्त दौरे की बुकिंग करें", href: "/contact", image: "/images/park.jpg", alt: "सनराइज़ के धूप भरे बगीचे में हँसते और खेलते बच्चे" },
@@ -642,8 +655,10 @@ const hi: Dictionary = {
     lineOne: "बड़े सपने",
     lineTwo: "छोटे हाथों से शुरू होते हैं।",
     body: "धैर्यपूर्ण, खेल-आधारित सीखने के पच्चीस साल — क्योंकि बचपन कोई दौड़ नहीं, एक बगीचा है।",
-    quote: "छोटे हाथ। दृढ़ हृदय। बड़ी कल्पनाएँ।",
-    note: "1998 से · कोरमंगला, बेंगलुरु",
+    quote: "छोटे कदम… बड़े सपने…",
+    promise: "सुरक्षित हाथ… खुश दिल… उज्ज्वल भविष्य…",
+    tomorrow: "खुश बच्चे ही उज्ज्वल कल बनाते हैं",
+    note: "1998 से · घाज़ियाबाद",
   },
 
   welcome: {
@@ -752,7 +767,7 @@ const hi: Dictionary = {
       { q: "क्या मैं तिमाही की जगह मासिक भुगतान कर सकता/सकती हूं?", a: "हां। ट्यूशन मासिक या तिमाही दोनों तरह से दी जा सकती है; तिमाही हमारा डिफ़ॉल्ट बिलिंग चक्र है।" },
       { q: "क्या भोजन या गतिविधियों के अलग पैसे लगते हैं?", a: "नहीं। नाश्ता, लंच, दो स्नैक, सीखने की सामग्री और गतिविधि खर्च — सब ट्यूशन में शामिल हैं।" },
       { q: "भाई-बहन छूट कैसे लागू होती है?", a: "सनराइज़ में पढ़ने वाले दूसरे बच्चे की मासिक ट्यूशन पर 10% छूट मिलती है।" },
-      { q: "क्या परिवहन शामिल है?", a: "घर-से-घर बस वैकल्पिक है — ₹2,500 प्रति माह। कोरमंगला के कई परिवार इसे दोनों तरफ इस्तेमाल करते हैं।" },
+      { q: "क्या परिवहन शामिल है?", a: "घर-से-घर बस वैकल्पिक है — ₹2,500 प्रति माह। घाज़ियाबाद के कई परिवार इसे दोनों तरफ इस्तेमाल करते हैं।" },
     ],
     ctaTitle: "फैसले से पहले हमसे मिलिए",
     ctaBody: "मुफ्त दौरा बुक करें — हम फीस व्यवस्था, सुविधाएं और भाई-बहन छूट खुद समझाएंगे।",
@@ -763,12 +778,23 @@ const hi: Dictionary = {
     kicker: "अभिभावक हमें क्यों पसंद करते हैं",
     title: "हर दिन, सनराइज़ का वादा",
     items: [
-      { label: "सुरक्षित और सुरक्षा", desc: "CCTV, सुरक्षित एंट्री और आपातकालीन अभ्यास" },
-      { label: "प्रमाणित शिक्षक", desc: "अर्ली-इयर्स डिग्रियां और CPR/फर्स्ट एड" },
-      { label: "रोज ताजा खाना", desc: "शेफ द्वारा बनाया, नट-फ्री, साप्ताहिक मेनू" },
-      { label: "खेल-आधारित शिक्षा", desc: "मोंटेसरी-प्रेरित पाठ्यक्रम" },
-      { label: "छोटी कक्षाएं", desc: "1:3 से 1:8 अनुपात, हमेशा 2 वयस्क" },
-      { label: "घर-से-घर बस", desc: "GPS-ट्रैक्ड और नैप-फ्रेंडली सीटें" },
+      { label: "सुरक्षित व साफ़ वातावरण", desc: "CCTV, सुरक्षित प्रवेश और रोज़ाना सफ़ाई" },
+      { label: "स्वस्थ व पौष्टिक भोजन", desc: "शेफ द्वारा बनाया, नट-फ्री, संतुलित साप्ताहिक मेनू" },
+      { label: "मज़ेदार सीखने की गतिविधियाँ", desc: "हर दिन खेल-भरे, हाथों से सीखने के अनुभव" },
+      { label: "योग व ध्यान", desc: "शांत साँसें, हलचल और मन के पल" },
+      { label: "रचनात्मक कला व शिल्प", desc: "रंग, मिट्टी, संगीत और गंदी मस्ती" },
+      { label: "सामाजिक कौशल व आत्मविश्वास", desc: "बाँटना, बारी का इंतज़ार और खूब सराहना" },
+    ],
+  },
+
+  careFor: {
+    kicker: "हम इनकी देखभाल करते हैं",
+    title: "हर छोटे चरण के लिए, प्यार के साथ",
+    items: [
+      { label: "शिशु", ages: "6 महीने+", note: "कोमल देखभाल, स्नेह और सुरक्षित संवेदी खेल" },
+      { label: "लिटल किड्स", ages: "1–3 साल", note: "जिज्ञासा, हलचल और पहली दोस्ती" },
+      { label: "प्रीस्कूलर", ages: "3–5 साल", note: "खेल से सीखना और स्कूल के लिए तैयारी" },
+      { label: "स्कूल के बाद की देखभाल", ages: "8 साल तक", note: "होमवर्क, शौक और खुशहाल दोपहर" },
     ],
   },
 
@@ -990,11 +1016,11 @@ const hi: Dictionary = {
     gettingThereItems: [
       "गेट पर ही मुफ्त अभिभावक पार्किंग — बजर बजाइए, हम आपको इशारा करेंगे।",
       "GPS-ट्रैक्ड घर-से-घर बस सेवा, सुबह 7:30–9:00 और शाम 3:30–6:00।",
-      "कोरमंगला 5th ब्लॉक मेट्रो — बाहर निकलें, छोटी नीली बेकरी पर बायें, 2 मिनट पैदल।",
+      "घाज़ियाबाद 5th ब्लॉक मेट्रो — बाहर निकलें, छोटी नीली बेकरी पर बायें, 2 मिनट पैदल।",
     ],
-    mapAria: "सनराइज़ किंडरगार्टन का चित्रित नक्शा — 42 लोटस एवेन्यू, लोटस पार्क के बगल में",
-    streetName: "LOTUS AVENUE",
-    parkName: "LOTUS PARK",
+    mapAria: "सनराइज़ किंडरगार्टन का चित्रित नक्शा — चिपियाना बुजुर्ग, स्थानीय पार्क के बगल में",
+    streetName: "CHIPIYANA BUJURG",
+    parkName: "LOCAL PARK",
   },
   form: {
     name: "आपका नाम *",
@@ -1040,9 +1066,9 @@ const hi: Dictionary = {
     productPerks: [
       "बच्चों के लिए सुरक्षित, गैर-ज़हरीली सामग्री",
       "कक्षा के हाथ से लिखे नोट के साथ पैक",
-      "बेंगलुरु में 2–3 स्कूल दिनों में डिलीवरी",
+      "घाज़ियाबाद में 2–3 स्कूल दिनों में डिलीवरी",
     ],
-    deliveryInfo: "बेंगलुरु में 2–3 स्कूल दिनों में डिलीवरी",
+    deliveryInfo: "घाज़ियाबाद में 2–3 स्कूल दिनों में डिलीवरी",
     secureCheckout: "डिलीवरी पर नकद/UPI · ऑनलाइन भुगतान की ज़रूरत नहीं",
     relatedTitle: "आपको ये भी पसंद आ सकते हैं",
     relatedSub: "सनराइज़ शेल्फ से कुछ और छोटे खजाने।",
@@ -1146,7 +1172,7 @@ const hi: Dictionary = {
     paymentTitle: "भुगतान",
     paymentValue: "डिलीवरी पर नकद / UPI",
     deliveryTitle: "डिलीवरी",
-    deliveryValue: "बेंगलुरु में 2–3 स्कूल दिन",
+    deliveryValue: "घाज़ियाबाद में 2–3 स्कूल दिन",
     subtotal: "उप-योग",
     delivery: "डिलीवरी",
     discount: "कूपन छूट",
@@ -1154,7 +1180,7 @@ const hi: Dictionary = {
     continueShopping: "खरीदारी जारी रखें",
     viewOrders: "मेरे ऑर्डर देखें",
     notFoundTitle: "इस डिवाइस पर ऑर्डर नहीं मिला",
-    notFoundBody: "इस ब्राउज़र में ऑर्डर {orderNumber} का विवरण नहीं मिला। +91 98450 12345 पर कॉल करें, हम तुरंत मदद करेंगे।",
+    notFoundBody: "इस ब्राउज़र में ऑर्डर {orderNumber} का विवरण नहीं मिला। +91 97185 76341 पर कॉल करें, हम तुरंत मदद करेंगे।",
     callUs: "स्कूल को कॉल करें",
   },
 

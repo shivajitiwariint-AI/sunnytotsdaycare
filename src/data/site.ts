@@ -5,10 +5,10 @@
 
 export const SITE = {
   name: "Sunrise Daycare",
-  phone: "+91 98450 12345",
-  phoneHref: "tel:+919845012345",
+  phone: "+91 97185 76341",
+  phoneHref: "tel:+919718576341",
   email: "hello@sunrisedaycare.in",
-  address: "42 Lotus Avenue, 5th Block, Koramangala, Bengaluru, KA 560095",
+  address: "Chipiyana Bujurg, Ghaziabad",
   established: 1998,
 };
 

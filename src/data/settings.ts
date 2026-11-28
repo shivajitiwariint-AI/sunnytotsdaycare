@@ -68,9 +68,9 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     tuition: Object.fromEntries(CLASSES.map((c) => [c.id, c.tuitionInr])),
   },
   seo: {
-    title: "Sunrise Daycare — Play-Based Kindergarten & Daycare in Bengaluru",
+    title: "Sunrise Daycare — Play-Based Kindergarten & Daycare in Ghaziabad",
     description:
-      "Sunrise Daycare is a joyful, play-based kindergarten and daycare for children aged 12 months to 5 years in Koramangala, Bengaluru. Small classes, certified teachers, fresh homemade meals, outdoor adventures and a home away from home.",
+      "Sunrise Daycare is a joyful, play-based kindergarten and daycare for children aged 12 months to 5 years in Ghaziabad. Small classes, certified teachers, fresh homemade meals, outdoor adventures and a home away from home.",
   },
 };
 

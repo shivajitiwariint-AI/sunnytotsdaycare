@@ -28,6 +28,7 @@ export const CONTENT_PAGES: AdminPageDef[] = [
       { key: "homeClasses", label: "Classes header", hint: "Landing-page classes section" },
       { key: "homeFees", label: "Fees header", hint: "Landing-page fee section" },
       { key: "features", label: "Why Sunrise", hint: "Six feature blurbs" },
+      { key: "careFor", label: "We care for", hint: "Infants → after-school care age groups" },
       { key: "day", label: "A day at Sunrise", hint: "Timetable, meals and allergy notes" },
       { key: "gallery", label: "Gallery", hint: "Captions and lightbox labels" },
       { key: "testimonials", label: "Parent voices", hint: "Four testimonials" },

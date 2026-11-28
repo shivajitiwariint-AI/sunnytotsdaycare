@@ -53,7 +53,7 @@ export default function SettingsForm({ initial }: { initial: SiteSettings }) {
           </div>
           <label className="mt-4 block">
             <span className={label}>Phone</span>
-            <input className={field} value={settings.phone} onChange={(e) => setTop("phone", e.target.value)} placeholder="+91 98450 12345" />
+            <input className={field} value={settings.phone} onChange={(e) => setTop("phone", e.target.value)} placeholder="+91 97185 76341" />
           </label>
           <label className="mt-4 block">
             <span className={label}>Email</span>

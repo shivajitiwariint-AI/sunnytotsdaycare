@@ -51,7 +51,11 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${lato.variable} ${handlee.variable} ${baloo.variable} ${kalam.variable}`}>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={`${lato.variable} ${handlee.variable} ${baloo.variable} ${kalam.variable}`}
+    >
       <body className="min-h-screen bg-cream font-lato text-ink antialiased">{children}</body>
     </html>
   );

@@ -4,7 +4,7 @@ import CheckoutContent from "@/components/CheckoutContent";
 export const metadata: Metadata = {
   title: "Checkout — Cash / UPI on Delivery",
   description:
-    "Complete your Sunrise Daycare shop order. Add your name, phone and delivery address — pay cash or UPI when your order arrives. Free delivery above ₹999 in Bengaluru.",
+    "Complete your Sunrise Daycare shop order. Add your name, phone and delivery address — pay cash or UPI when your order arrives. Free delivery above ₹999 in Ghaziabad.",
 };
 
 export default function CheckoutPage() {

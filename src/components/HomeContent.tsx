@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight, CheckCircle2, ShieldCheck, GraduationCap, Apple, Blocks,
-  HeartHandshake, Bus, Phone, Tag, IndianRupee, Shirt, Star, MapPin,
+  HeartHandshake, Bus, Phone, Tag, IndianRupee, Shirt, Star, MapPin, Sun,
 } from "lucide-react";
 import Hero from "@/components/Hero";
 import SectionHeader from "@/components/SectionHeader";
@@ -123,7 +123,8 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
             <svg aria-hidden="true" viewBox="0 0 120 40" className="absolute right-8 top-8 h-10 w-28 text-sun/40" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
               <path d="M4 26c12-14 18 6 26-8s16 12 22-6 14 16 22 2 16 6 30-8" />
             </svg>
-            <p className="font-handlee text-2xl text-sun">{t.slogan.kicker}</p>
+            <p className="mt-4 font-handlee text-lg text-cream/70">{t.slogan.promise}</p>
+            <p className="mt-1 font-handlee text-2xl text-sun">{t.slogan.kicker}</p>
             <p className="mt-4 font-lato font-black uppercase leading-[0.95] tracking-tight text-white">
               <span className="block text-5xl sm:text-6xl lg:text-[4.25rem]">{t.slogan.lineOne}</span>
               <span className="mt-2 block max-w-xl font-light normal-case italic leading-[1.02] text-sun text-4xl sm:text-5xl lg:text-[3.5rem]">
@@ -134,6 +135,9 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
 
             <figure className="mt-8 flex items-start gap-3 border-l-4 border-tang pl-4">
               <blockquote className="font-handlee text-xl leading-snug text-sun/95">&ldquo;{t.slogan.quote}&rdquo;</blockquote>
+              <figcaption className="self-center font-lato text-[10px] font-black uppercase tracking-[0.2em] text-cream/60">
+                {t.slogan.tomorrow}
+              </figcaption>
             </figure>
 
             <p className="mt-6 flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.3em] text-cream/55">
@@ -270,7 +274,29 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
         </div>
       </section>
 
-      {/* ── A DAY AT FABLE ──────────────────────────────────── */}
+      {/* ── WE CARE FOR · ages from the Sunrise poster ───────── */}
+      <section className="bg-paper py-16">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <SectionHeader kicker={t.careFor.kicker} title={t.careFor.title} />
+          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[ShieldCheck, Star, GraduationCap, Sun].map((Icon, i) => {
+              const item = t.careFor.items[i];
+              return (
+                <div key={item.label} className="group rounded-3xl bg-white p-6 shadow-sm ring-1 ring-ink/5 transition-all hover:-translate-y-1 hover:shadow-xl">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-tang-soft text-tang-dark">
+                    <Icon size={24} strokeWidth={2} />
+                  </span>
+                  <p className="mt-4 font-lato text-lg font-black leading-tight text-ink">{item.label}</p>
+                  <p className="mt-1 text-[11px] font-black uppercase tracking-widest text-tang-dark">{item.ages}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">{item.note}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* ── A DAY AT SUNRISE ──────────────────────────────────── */}
       <section className="bg-cream py-16">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <SectionHeader

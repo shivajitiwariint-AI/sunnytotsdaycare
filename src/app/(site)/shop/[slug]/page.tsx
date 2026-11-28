@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: PageProps<"/shop/[slug]">): P
   if (!product) return { title: "Product Not Found" };
   return {
     title: `${product.nameEn} — Sunrise Shop`,
-    description: `${product.descriptionEn} ₹${product.priceInr}, cash/UPI on delivery with free delivery above ₹999 in Bengaluru.`,
+    description: `${product.descriptionEn} ₹${product.priceInr}, cash/UPI on delivery with free delivery above ₹999 in Ghaziabad.`,
   };
 }
 
