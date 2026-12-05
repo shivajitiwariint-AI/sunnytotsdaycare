@@ -42,7 +42,7 @@ const en = {
     nextSlide: "Next slide",
     goToSlide: "Go to slide",
     exploreCta: "Explore Classes",
-    trustLine: "850+ happy families",
+    trustLine: "150+ happy families",
     reviewsLine: "4.9/5 · 220 reviews",
     ratioTop: "Small Classes",
     ratioBottom: "1 : 3 to 1 : 8 ratios",
@@ -52,11 +52,11 @@ const en = {
     kicker: "The Sunrise Daycare Promise",
     lineOne: "Big dreams start",
     lineTwo: "with small hands.",
-    body: "Twenty-five years of patient, playful learning — because childhood is not a race, it is a garden.",
+    body: "Nine years of patient, playful learning — because childhood is not a race, it is a garden.",
     quote: "Small steps… big dreams…",
     promise: "Safe hands… happy hearts… bright future…",
     tomorrow: "Happy children make a brighter tomorrow",
-    note: "Est. 1998 · Ghaziabad",
+    note: "Est. 2026 · Ghaziabad",
   },
 
   welcome: {
@@ -350,7 +350,7 @@ const en = {
   },
 
   footer: {
-    about: "A joyful, play-based kindergarten and daycare where children aged 12 months to 5 years grow curious, confident and kind — since 1998.",
+    about: "A joyful, play-based kindergarten and daycare where children aged 12 months to 5 years grow curious, confident and kind — since 2026.",
     explore: "Explore",
     ourClasses: "Our Classes",
     visitUs: "Visit Us",
@@ -381,8 +381,8 @@ const en = {
     storyKicker: "Our Story",
     storyTitle: "From One Little Room to a Kindergarten Family",
     paragraphs: [
-      "In 1998, Maria Alvarez opened a single classroom above her bakery with six children, a guinea pig named Captain Carrot, and one conviction: if children feel safe and adored, learning happens on its own.",
-      "Twenty-five years and 850+ graduates later, Sunrise is a four-classroom village with an art studio, a garden, a GPS-tracked bus and a chef who hides spinach in everything. The guinea pig’s grandchildren still greet each new Little Lamb at the door.",
+      "In 2026, Jyoti Chaudhari opened a single classroom above her bakery with six children, a guinea pig named Captain Carrot, and one conviction: if children feel safe and adored, learning happens on its own.",
+      "Nine years and 150+ graduates later, Sunrise is a four-classroom village with an art studio, a garden, a GPS-tracked bus and a chef who hides spinach in everything. The guinea pig’s grandchildren still greet each new Little Lamb at the door.",
     ],
     quote: "“We don't raise students. We raise wonderers — and wonderers become readers, scientists and kind humans.”",
     valuesKicker: "What We Believe",
@@ -420,7 +420,7 @@ const en = {
       "Ghaziabad 5th Block metro — exit, left at the little blue bakery, 2 minutes on foot.",
     ],
     mapAria: "Illustrated map — Sunrise Daycare, Chipiyana Bujurg, next to the neighbourhood park",
-    streetName: "CHIPIYANA BUJURG",
+    streetName: "OM SAI GARDEN",
     parkName: "LOCAL PARK",
   },
   form: {
@@ -644,7 +644,7 @@ const hi: Dictionary = {
     nextSlide: "अगला स्लाइड",
     goToSlide: "स्लाइड पर जाएं",
     exploreCta: "कक्षाएं देखें",
-    trustLine: "850+ खुश परिवार",
+    trustLine: "150+ खुश परिवार",
     reviewsLine: "4.9/5 · 220 समीक्षाएं",
     ratioTop: "छोटी कक्षाएं",
     ratioBottom: "1 : 3 से 1 : 8 अनुपात",
@@ -654,11 +654,11 @@ const hi: Dictionary = {
     kicker: "सनराइज़ का वादा",
     lineOne: "बड़े सपने",
     lineTwo: "छोटे हाथों से शुरू होते हैं।",
-    body: "धैर्यपूर्ण, खेल-आधारित सीखने के पच्चीस साल — क्योंकि बचपन कोई दौड़ नहीं, एक बगीचा है।",
+    body: "धैर्यपूर्ण, खेल-आधारित सीखने के नौ साल — क्योंकि बचपन कोई दौड़ नहीं, एक बगीचा है।",
     quote: "छोटे कदम… बड़े सपने…",
     promise: "सुरक्षित हाथ… खुश दिल… उज्ज्वल भविष्य…",
     tomorrow: "खुश बच्चे ही उज्ज्वल कल बनाते हैं",
-    note: "1998 से · घाज़ियाबाद",
+    note: "2026 से · घाज़ियाबाद",
   },
 
   welcome: {
@@ -950,7 +950,7 @@ const hi: Dictionary = {
   },
 
   footer: {
-    about: "1998 से, 12 महीने से 5 साल तक के बच्चों के लिए खुशीदार, खेल-आधारित किंडरगार्टन और डेकेयर — जहां बच्चे जिज्ञासु, आत्मविश्वासी और दयालु बनते हैं।",
+    about: "2026 से, 12 महीने से 5 साल तक के बच्चों के लिए खुशीदार, खेल-आधारित किंडरगार्टन और डेकेयर — जहां बच्चे जिज्ञासु, आत्मविश्वासी और दयालु बनते हैं।",
     explore: "खोजें",
     ourClasses: "हमारी कक्षाएं",
     visitUs: "हमसे मिलें",
@@ -981,8 +981,8 @@ const hi: Dictionary = {
     storyKicker: "हमारी कहानी",
     storyTitle: "एक छोटे कमरे से किंडरगार्टन परिवार तक",
     paragraphs: [
-      "1998 में मारिया अल्वारेज़ ने अपनी बेकरी के ऊपर एक कक्षा खोली — छह बच्चे, कैप्टन कैरट नाम का एक गिला पिग, और एक विश्वास: अगर बच्चे सुरक्षित और प्रिय महसूस करें, तो सीखना खुद हो जाता है।",
-      "पच्चीस साल और 850+ स्नातकों के बाद, सनराइज़ एक चार-कक्षीय गांव है जिसमें आर्ट स्टूडियो, गार्डन, GPS-ट्रैक्ड बस और एक शेफ है जो हर चीज़ में पालक छिपाता है। गिला पिग के पोते-पोतियां आज भी हर नए लिटिल लैंब का दरवाज़े पर स्वागत करते हैं।",
+      "2026 में मारिया अल्वारेज़ ने अपनी बेकरी के ऊपर एक कक्षा खोली — छह बच्चे, कैप्टन कैरट नाम का एक गिला पिग, और एक विश्वास: अगर बच्चे सुरक्षित और प्रिय महसूस करें, तो सीखना खुद हो जाता है।",
+      "नौ साल और 150+ स्नातकों के बाद, सनराइज़ एक चार-कक्षीय गांव है जिसमें आर्ट स्टूडियो, गार्डन, GPS-ट्रैक्ड बस और एक शेफ है जो हर चीज़ में पालक छिपाता है। गिला पिग के पोते-पोतियां आज भी हर नए लिटिल लैंब का दरवाज़े पर स्वागत करते हैं।",
     ],
     quote: "“हम छात्र नहीं पालते। हम जिज्ञासु लोग पालते हैं — और जिज्ञासु लोग पढ़ने वाले, वैज्ञानिक और दयालु इंसान बनते हैं।”",
     valuesKicker: "हमारा विश्वास",
@@ -1019,7 +1019,7 @@ const hi: Dictionary = {
       "घाज़ियाबाद 5th ब्लॉक मेट्रो — बाहर निकलें, छोटी नीली बेकरी पर बायें, 2 मिनट पैदल।",
     ],
     mapAria: "सनराइज़ किंडरगार्टन का चित्रित नक्शा — चिपियाना बुजुर्ग, स्थानीय पार्क के बगल में",
-    streetName: "CHIPIYANA BUJURG",
+    streetName: "OM SAI GARDEN",
     parkName: "LOCAL PARK",
   },
   form: {

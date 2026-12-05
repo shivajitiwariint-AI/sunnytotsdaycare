@@ -8,8 +8,8 @@ export const SITE = {
   phone: "+91 97185 76341",
   phoneHref: "tel:+919718576341",
   email: "hello@sunrisedaycare.in",
-  address: "Chipiyana Bujurg, Ghaziabad",
-  established: 1998,
+  address: "House 70, Street 9, Om Sai Garden, Chipiyana Bujurg, Gautam Buddh Nagar",
+  established: 2026,
 };
 
 export const NAV_LINKS = [
@@ -86,11 +86,11 @@ export const POST_META: Array<{ slug: string; image: string; category: PostCateg
 
 // ── Team (order MUST match team in the dictionary) ─────────────
 export const TEAM = [
-  { name: "Maria Alvarez", initials: "MA", color: "bg-tang", years: "24 yrs" },
+  { name: "Jyoti Chaudhari", initials: "JC", color: "bg-tang", years: "24 yrs" },
   { name: "Daniel Brooks", initials: "DB", color: "bg-sky",  years: "11 yrs" },
   { name: "Priya Nair",    initials: "PN", color: "bg-grape",years: "9 yrs" },
   { name: "Chloe Bennett", initials: "CB", color: "bg-leaf", years: "7 yrs" },
 ];
 
 // ── Stats (values invariant, labels live in the dictionary) ─────
-export const STATS = [{ value: "850+" }, { value: "4.9/5" }, { value: "28" }, { value: "25+" }];
+export const STATS = [{ value: "150+" }, { value: "4.9/5" }, { value: "28" }, { value: "9+" }];

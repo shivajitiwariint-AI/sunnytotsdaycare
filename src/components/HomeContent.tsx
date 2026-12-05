@@ -46,7 +46,7 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
             <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[2.5rem] border-8 border-cream shadow-2xl">
               <Image
                 src="/images/teacher.jpg"
-                alt="Maria Alvarez, Sunrise's founder and principal"
+                alt="Jyoti Chaudhari, Sunrise's founder and principal"
                 fill
                 sizes="(max-width: 1024px) 90vw, 400px"
                 className="object-cover object-top"
@@ -81,7 +81,7 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
                 <ArrowRight size={17} className="transition-transform group-hover:translate-x-1" />
               </Link>
               <p className="font-handlee text-2xl leading-none text-ink-soft">
-                — Maria Alvarez,<br />
+                — Jyoti Chaudhari,<br />
                 <span className="text-base text-tang">{t.welcome.signatureRole}</span>
               </p>
             </div>

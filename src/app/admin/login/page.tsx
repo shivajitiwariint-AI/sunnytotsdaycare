@@ -53,7 +53,7 @@ export default async function AdminLoginPage() {
           </p>
           <div className="mt-8 flex gap-8 border-t border-white/15 pt-6 text-cream/80">
             {[
-              { Icon: Users, label: "850+ families" },
+              { Icon: Users, label: "Families first" },
               { Icon: IndianRupee, label: "Transparent fees" },
               { Icon: Sparkles, label: `Est. ${settings.established}` },
             ].map(({ Icon, label }) => (
