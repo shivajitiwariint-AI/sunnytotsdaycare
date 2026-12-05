@@ -45,7 +45,7 @@ export default function HomeContent({ posts }: { posts: BlogPost[] }) {
             <div aria-hidden="true" className="absolute -left-6 -top-6 h-28 w-28 rounded-full border-[14px] border-sun-soft" />
             <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[2.5rem] border-8 border-cream shadow-2xl">
               <Image
-                src="/images/teacher.jpg"
+                src="/images/founder-jyoti.png"
                 alt="Jyoti Chaudhari, Sunrise's founder and principal"
                 fill
                 sizes="(max-width: 1024px) 90vw, 400px"
